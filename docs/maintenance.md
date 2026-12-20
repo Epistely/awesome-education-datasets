@@ -32,7 +32,7 @@ Review CSSD manually. The monitor covers six dataset source roles. Review public
 
 ## 外链核对 / External references
 
-推送至 main 或在 main 手动运行工作流时，destinations 任务执行以下检查。PR 仅作离线回归。
+推送至 main、在 main 手动运行工作流或提交同仓库 PR 时，destinations 任务执行以下检查。来自分叉仓库的 PR 仅作离线回归。
 
 1. `python3 scripts/links.py` 打印按网址排序的清单。从 0 开始编号，同一文件的页码片段合并。保留版本查询参数。
 2. `python3 scripts/online.py` 只访问已核对的 HTTPS 主机，按主机限速。最多请求七跳，每个 HTML 或 PDF 响应最多读前 32 KiB，不记录正文、不登录、不解析受限数据。身份服务跳转、验证页、非 HTTPS 及未批准主机停止跟随。CSSD 地址单独人工核对。

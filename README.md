@@ -4,7 +4,7 @@
 
 # Awesome Education Datasets
 
-English · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [v1.0.0](VERSION)
+English · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [v1.1.0](VERSION)
 
 Find data for education research across **30 studies and statistical series**. Select a study for measures, access terms and published research.
 

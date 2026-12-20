@@ -4,7 +4,7 @@
 
 # 全球教育研究数据库精选
 
-[English](README.md) · 简体中文 · [参与维护](CONTRIBUTING.md) · [版本记录](CHANGELOG.md) · [v1.0.0](VERSION)
+[English](README.md) · 简体中文 · [参与维护](CONTRIBUTING.md) · [版本记录](CHANGELOG.md) · [v1.1.0](VERSION)
 
 收录 **30 个调查项目与统计系列**。点击项目名称，查看测量方法、获取条件和代表文献。
 

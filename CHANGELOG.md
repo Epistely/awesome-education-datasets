@@ -1,6 +1,6 @@
 # Changelog · 版本记录
 
-## Unreleased · 待发布
+## 1.1.0 · 2026-12-20
 
 - Corrected PISA access to registration and documented the separate PUF restrictions on sharing and identification.<br>
   修正 PISA 获取方式，补充登记要求、禁止转交数据和再识别等专项条款。
