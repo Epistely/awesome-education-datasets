@@ -1,0 +1,756 @@
+{
+  "checked": "2026-12-20",
+  "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+  "index": "https://webfs.oecd.org/pisa2022/index.html",
+  "constructs": {
+    "gender": {
+      "en": "Recorded sex or gender",
+      "zh": "性别记录"
+    },
+    "books": {
+      "en": "Books at home",
+      "zh": "家庭藏书量"
+    },
+    "belonging": {
+      "en": "School belonging",
+      "zh": "学校归属感"
+    }
+  },
+  "values": {
+    "sex": {
+      "1": "Female 女",
+      "2": "Male 男"
+    },
+    "male": {
+      "0": "Female or other 女性或其他",
+      "1": "Male 男"
+    },
+    "books00": {
+      "1": "0",
+      "2": "1–10",
+      "3": "11–50",
+      "4": "51–100",
+      "5": "101–250",
+      "6": "251–500",
+      "7": "501+"
+    },
+    "books03": {
+      "1": "0–10",
+      "2": "11–25",
+      "3": "26–100",
+      "4": "101–200",
+      "5": "201–500",
+      "6": "501+"
+    },
+    "books22": {
+      "1": "0",
+      "2": "1–10",
+      "3": "11–25",
+      "4": "26–100",
+      "5": "101–200",
+      "6": "201–500",
+      "7": "501+"
+    },
+    "agreement": {
+      "1": "Strongly agree 非常同意",
+      "2": "Agree 同意",
+      "3": "Disagree 不同意",
+      "4": "Strongly disagree 非常不同意"
+    },
+    "agreement00": {
+      "1": "Strongly disagree 非常不同意",
+      "2": "Disagree 不同意",
+      "3": "Agree 同意",
+      "4": "Strongly agree 非常同意"
+    },
+    "scale": "Continuous index 连续指数"
+  },
+  "special": {
+    "old": {
+      "7": "N/A 不适用",
+      "8": "M/R 多答",
+      "9": "Missing 缺失"
+    },
+    "old2": {
+      "97": "N/A 不适用",
+      "98": "M/R 多答",
+      "99": "Missing 缺失"
+    },
+    "na": {
+      "97": "N/A 不适用"
+    },
+    "miss": {
+      "999": "Missing 缺失"
+    },
+    "single": {
+      "9": "Missing 缺失"
+    },
+    "raw": {
+      "7": "N/A 不适用",
+      "8": "Invalid 无效",
+      "9": "Missing 缺失"
+    },
+    "wide": {
+      "97": "N/A 不适用",
+      "98": "Invalid 无效",
+      "99": "Missing 缺失"
+    },
+    "idx12": {
+      "9997": "N/A 不适用",
+      "9998": "Invalid 无效",
+      "9999": "Missing 缺失"
+    },
+    "skip": {
+      "5": "Valid skip 正常跳答",
+      "7": "N/A 不适用",
+      "8": "Invalid 无效",
+      "9": "No response 未回答"
+    },
+    "skip2": {
+      "95": "Valid skip 正常跳答",
+      "97": "N/A 不适用",
+      "98": "Invalid 无效",
+      "99": "No response 未回答"
+    },
+    "skip7": {
+      "9999995": "Valid skip 正常跳答",
+      "9999997": "N/A 不适用",
+      "9999998": "Invalid 无效",
+      "9999999": "No response 未回答"
+    },
+    "all": {
+      "5": "Valid skip 正常跳答",
+      "6": "System missing 系统缺失",
+      "7": "Not administered or N/A 未施测或不适用",
+      "8": "Invalid 无效",
+      "9": "No response 未回答"
+    },
+    "all2": {
+      "95": "Valid skip 正常跳答",
+      "96": "System missing 系统缺失",
+      "97": "Not administered or N/A 未施测或不适用",
+      "98": "Invalid 无效",
+      "99": "No response 未回答"
+    },
+    "unspecified": "Not listed 未列明",
+    "reserved": {
+      "7": "Reserved 保留",
+      "8": "Reserved 保留",
+      "9": "Missing 缺失"
+    }
+  },
+  "cycles": [
+    {
+      "year": 2000,
+      "archive": "intstud_read.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2000-database.html"
+        },
+        "syntax": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/sas-and-spss-control-files/PISA2000_SPSS_student_reading.txt",
+          "sha256": "59799097b5102efa2bcb1da8c3c68f5ffdc0f988f562f109e43737059dc34a35"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/questionnaires/PISA2000_Student_Questionnaire.doc",
+          "sha256": "23d15a23c01e0e9096e964f3c8841a602234fbc1a06820f72448c623bfaa368b"
+        },
+        "b": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/codebooks/PISA2000_Codebook_student_questionnaire.pdf",
+          "sha256": "012371c16912b05bc9e0c646cd45622d72081b72caa8cf4012084507962b15fd"
+        }
+      },
+      "sheet": null,
+      "note": {
+        "en": "Reading archive only. Higher codes indicate stronger agreement on Q31c. The book categories differ from later rounds.",
+        "zh": "仅定位阅读卷数据包。Q31c 取值越大越认同，藏书分组与后续轮次不同。"
+      },
+      "variables": [
+        {
+          "name": "ST03Q01",
+          "construct": "gender",
+          "kind": "item",
+          "questions": {
+            "q": "Q3"
+          },
+          "codebook": "1",
+          "values": "sex",
+          "special": "old"
+        },
+        {
+          "name": "ST37Q01",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "Q37"
+          },
+          "codebook": "26",
+          "values": "books00",
+          "special": "old2"
+        },
+        {
+          "name": "ST31Q03",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "q": "Q31c"
+          },
+          "codebook": "20",
+          "values": "agreement00",
+          "special": "old"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "46",
+          "values": "scale",
+          "special": "na"
+        }
+      ],
+      "belonging": "located"
+    },
+    {
+      "year": 2003,
+      "archive": "INT_stui_2003_v2.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2003-database.html"
+        },
+        "syntax": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/sas-and-spss-control-files/PISA2003_SPSS_student.txt",
+          "sha256": "2e713b7558d9d83d27dc226f57ce219ecec6378e27b4532485036e3bec37a73a"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/questionnaires/StQ_Questionnaire2003.pdf",
+          "sha256": "5e374bb9d3dce0b1541ed131310045f3499ab785f7062af656c74ee189a6565c"
+        },
+        "b": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/codebooks/StQ_CodeBook_2003.pdf",
+          "sha256": "a079ce143b013741db42f08f81099f5960fc30193d80d04087323797dc6b1682"
+        }
+      },
+      "sheet": null,
+      "note": {
+        "en": "Q27c runs in the opposite direction to Q31c in 2000. Compare category labels before recoding.",
+        "zh": "Q27c 与 2000 年 Q31c 方向相反，重编码前先核对选项。"
+      },
+      "variables": [
+        {
+          "name": "ST03Q01",
+          "construct": "gender",
+          "kind": "item",
+          "questions": {
+            "q": "Q3 p3"
+          },
+          "codebook": "2–3",
+          "values": "sex",
+          "special": "raw"
+        },
+        {
+          "name": "ST19Q01",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "Q19 p12"
+          },
+          "codebook": "8",
+          "values": "books03",
+          "special": "raw"
+        },
+        {
+          "name": "ST27Q03",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "q": "Q27c p16"
+          },
+          "codebook": "12",
+          "values": "agreement",
+          "special": "raw"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "53",
+          "values": "scale",
+          "special": "miss"
+        }
+      ],
+      "belonging": "located"
+    },
+    {
+      "year": 2006,
+      "archive": "INT_Stu06_Dec07.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2006-database.html"
+        },
+        "syntax": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/sas-and-spss-control-files/PISA2006_SPSS_student.txt",
+          "sha256": "5c45cf5b2cb391e292c9cca1a30554af2118cd396d048aea7f0cc926190fa060"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/questionnaires/PISA06_Student_questionnaire.pdf",
+          "sha256": "24345ea45b8a5e0d444d988ddc2e3ad5be5119b98044d5beb56b585362d63fde"
+        },
+        "b": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/codebooks/Codebook_Stu06_Dec07.pdf",
+          "sha256": "76805b6048fa5f397d4c815f056097ff7122e9728c6e2b2b17775562bbc95248"
+        }
+      },
+      "sheet": null,
+      "note": {
+        "en": "The gender value labels list only 9 for missing. Check the grouped missing declaration in the import syntax as well.",
+        "zh": "性别值标签只列出缺失码 9，还应检查导入语法中的成组缺失声明。"
+      },
+      "variables": [
+        {
+          "name": "ST04Q01",
+          "construct": "gender",
+          "kind": "item",
+          "questions": {
+            "q": "Q4 p3"
+          },
+          "codebook": "4",
+          "values": "sex",
+          "special": "reserved"
+        },
+        {
+          "name": "ST15Q01",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "Q15 p10"
+          },
+          "codebook": "28",
+          "values": "books03",
+          "special": "raw"
+        }
+      ],
+      "belonging": "not-located"
+    },
+    {
+      "year": 2009,
+      "archive": "INT_STQ09_DEC11.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2009-database.html"
+        },
+        "syntax": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/sas-and-spss-control-files/PISA2009_SPSS_student.txt",
+          "sha256": "d0860e20db8235089f8b36ae44e96e175cd9be5fa6739eb2abdb46460497412f"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/questionnaires/PISA09_Student_questionnaire.pdf",
+          "sha256": "b95031ecf039c6201fcd28f26f72195b3acb9edb2c21093ee0eab5651100f1f6"
+        },
+        "b": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/codebooks/Codebook_STQ09_DEC11.pdf",
+          "sha256": "e8a38f88478fde54f41b9d8e46b545b2357fd7ab9cc05a0a02908bb427feeb76"
+        }
+      },
+      "sheet": null,
+      "note": {
+        "en": "For ST04Q01 the PDF lists 9. The SPSS labels also reserve 7 and 8.",
+        "zh": "ST04Q01 的 PDF 列出 9，SPSS 标签还保留了 7 和 8。"
+      },
+      "variables": [
+        {
+          "name": "ST04Q01",
+          "construct": "gender",
+          "kind": "item",
+          "questions": {
+            "q": "Q4 p3"
+          },
+          "codebook": "9",
+          "values": "sex",
+          "special": "raw"
+        },
+        {
+          "name": "ST22Q01",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "Q22 p12"
+          },
+          "codebook": "76",
+          "values": "books03",
+          "special": "raw"
+        }
+      ],
+      "belonging": "not-located"
+    },
+    {
+      "year": 2012,
+      "archive": "INT_STU12_DEC03.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2012-database.html"
+        },
+        "syntax": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/sas-and-spss-control-files/SPSS%20syntax%20to%20read%20in%20student%20questionnaire%20data%20file.txt",
+          "sha256": "50893d9daa291b24b67e2d9a940885ba10e541e8767e13206403d8ea453ec07f"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20A%20PISA%202012.pdf",
+          "sha256": "bab5a7da12c4a6a2e60786bfd1c641b7a4d93595e5ed865a8ccee437b76d72f4"
+        },
+        "b": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/codebooks/Codebook%20for%20student%20questionnaire%20data%20file.pdf",
+          "sha256": "6cf7382c80f07e4f2863666241ef1a4b6b0f0f31b11e913d4ba455abda26d383"
+        },
+        "B": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20B%20PISA%202012.pdf",
+          "sha256": "f74f3ceb1d7e184ad9e2f620520cf725c95805de85cbdb6466b6a8628853a05c"
+        },
+        "C": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20C%20PISA%202012.pdf",
+          "sha256": "bfd0ec45f716c2a8f9c8695901c15e8125abe7fb8e3dfa41e98fd4c4eadf41c5"
+        },
+        "UH": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20UH%20PISA%202012.pdf",
+          "sha256": "b5fe6a921af8dbe4292fe6806f3373ebd0f7c51a08d920f0c5ab5fcc0cc3cd40"
+        }
+      },
+      "sheet": null,
+      "note": {
+        "en": "Printed Q27 is ST28Q01. The belonging item occurs in B and C only among these forms. Account for booklet assignment. Keep ANCBELONG separate. Gender and index exclusions follow the import syntax.",
+        "zh": "印刷题号 Q27 对应 ST28Q01。所查四卷中仅 B、C 有该归属感题，须考虑分卷设计。ANCBELONG 应单独处理。性别与指数的特殊码依据导入语法。"
+      },
+      "variables": [
+        {
+          "name": "ST04Q01",
+          "construct": "gender",
+          "kind": "item",
+          "questions": {
+            "q": "Q4 p5",
+            "B": "Q4 p5",
+            "C": "Q4 p5",
+            "UH": "Q4 p5"
+          },
+          "codebook": "64",
+          "values": "sex",
+          "special": "raw"
+        },
+        {
+          "name": "ST28Q01",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "Q27 p17",
+            "B": "Q27 p18",
+            "C": "Q27 p17",
+            "UH": "Q27 p18"
+          },
+          "codebook": "95",
+          "values": "books03",
+          "special": "raw"
+        },
+        {
+          "name": "ST87Q03",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "B": "Q37c p29",
+            "C": "Q51c p41"
+          },
+          "codebook": "147",
+          "values": "agreement",
+          "special": "raw"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "216",
+          "values": "scale",
+          "special": "idx12"
+        }
+      ],
+      "belonging": "located"
+    },
+    {
+      "year": 2015,
+      "archive": "PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2015-database.html"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2015-datasets/questionnaires/Student%20questionnaire%20CBA%20main%20PISA%202015.pdf",
+          "sha256": "b6fed56c496149b927bc6af4c9cfcc01e4b537df50d117764dd78a8749feaaf4"
+        },
+        "b": {
+          "url": "https://webfs.oecd.org/pisa/Codebook_CMB.xlsx",
+          "sha256": "61e4f09363c87470390f60f64d90b37af5902f12722fbea0ca24178df8e14c2c"
+        }
+      },
+      "sheet": "CY6_MS_CMB_STU_QQQ (Student)",
+      "note": {
+        "en": "Combined file and main computer form. The workbook gives no explicit special codes alongside gender or BELONG.",
+        "zh": "合并文件与机考主卷。工作表在性别和 BELONG 行旁未列专用缺失码。"
+      },
+      "variables": [
+        {
+          "name": "ST004D01T",
+          "construct": "gender",
+          "kind": "standardised",
+          "questions": {
+            "q": "ST004Q01TA p7"
+          },
+          "codebook": "1837",
+          "values": "sex",
+          "special": "unspecified"
+        },
+        {
+          "name": "ST013Q01TA",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "ST013Q01TA p14"
+          },
+          "codebook": "2513",
+          "values": "books03",
+          "special": "wide"
+        },
+        {
+          "name": "ST034Q03TA",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "q": "ST034Q03TA p33"
+          },
+          "codebook": "2922",
+          "values": "agreement",
+          "special": "raw"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "8091",
+          "values": "scale",
+          "special": "unspecified"
+        }
+      ],
+      "belonging": "located"
+    },
+    {
+      "year": 2018,
+      "archive": "SPSS_STU_QQQ.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2018-database.html"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2018-datasets/questionnaires/STUDENTS%20questionnaire%20PISA%202018%20main.pdf",
+          "sha256": "4ff743da24f814109433fe4701f544d599d605b8d02d4986e9b5e2529fd45298"
+        },
+        "b": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2018-datasets/codebook-and-compendia/PISA2018_CODEBOOK.xlsx",
+          "sha256": "04b5cad246f48511d15894d0d3aca4f5b6c19e8079bea4a090f2fb302a842066"
+        }
+      },
+      "sheet": "CY07_MSU_STU_QQQ",
+      "note": {
+        "en": "The skip code depends on field width. Inspect the stored missing values before numeric conversion.",
+        "zh": "跳答码随字段宽度变化。转换成数值前应先核对文件内的缺失值定义。"
+      },
+      "variables": [
+        {
+          "name": "ST004D01T",
+          "construct": "gender",
+          "kind": "standardised",
+          "questions": {
+            "q": "ST004Q01TA p6"
+          },
+          "codebook": "2152",
+          "values": "sex",
+          "special": "skip"
+        },
+        {
+          "name": "ST013Q01TA",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "ST013Q01TA p13"
+          },
+          "codebook": "2878",
+          "values": "books03",
+          "special": "skip2"
+        },
+        {
+          "name": "ST034Q03TA",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "q": "ST034Q03TA p58"
+          },
+          "codebook": "4396",
+          "values": "agreement",
+          "special": "skip"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "14225",
+          "values": "scale",
+          "special": "skip7"
+        }
+      ],
+      "belonging": "located"
+    },
+    {
+      "year": 2022,
+      "archive": "STU_QQQ_SPSS.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2022-database.html"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2022-datasets/questionnaires/COMPUTER-BASED%20STUDENT%20questionnaire%20PISA%202022.pdf",
+          "sha256": "80531c9601a672357236c29904c6497608e7e92592db2246820328a371437df5"
+        },
+        "b": {
+          "url": "https://webfs.oecd.org/pisa2022/CY08MSP_CODEBOOK_27thJune24.xlsx",
+          "sha256": "e130e8ea3bb328d09a02789291673531300870967e236dd8f658e7052e12c974"
+        }
+      },
+      "sheet": "CY08MSP_STU_QQQ",
+      "note": {
+        "en": "The first book band from 2018 splits into none and 1–10. ST034Q03TA now uses two-digit special codes.",
+        "zh": "2018 年藏书首档拆为无书与 1–10 本。ST034Q03TA 改用两位特殊码。"
+      },
+      "variables": [
+        {
+          "name": "ST004D01T",
+          "construct": "gender",
+          "kind": "standardised",
+          "questions": {
+            "q": "ST004Q01TA p4"
+          },
+          "codebook": "2208",
+          "values": "sex",
+          "special": "skip2"
+        },
+        {
+          "name": "ST255Q01JA",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "ST255Q01JA p10"
+          },
+          "codebook": "3028",
+          "values": "books22",
+          "special": "skip2"
+        },
+        {
+          "name": "ST034Q03TA",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "q": "ST034Q03TA p32"
+          },
+          "codebook": "3652",
+          "values": "agreement",
+          "special": "skip2"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "16385",
+          "values": "scale",
+          "special": "skip7"
+        }
+      ],
+      "belonging": "located"
+    },
+    {
+      "year": 2025,
+      "archive": "CY09_MS_STU_PUF.zip",
+      "documents": {
+        "database": {
+          "url": "https://www.oecd.org/en/data/datasets/pisa-2025-database.html"
+        },
+        "q": {
+          "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2025-datasets/questionnaires/STUDENT%20QUESTIONNAIRE%20PISA%202025.pdf",
+          "sha256": "9fac758f10e089400e56351fc2c9493403187f929e9f76714098d83d965eb81f"
+        },
+        "b": {
+          "url": "https://webfs.oecd.org/pisa2022/2025/PISA2025_Codebook.xlsx",
+          "sha256": "d527a3e75f4c2b49c9810728bea78381683ac98ddb28d40cc7d3824086473b1c"
+        }
+      },
+      "sheet": "STU",
+      "note": {
+        "en": "ST430Q01DA includes a national option (03). It is not the sampling field ST004D01T. MALE groups female and other together. The index now has two-digit special codes.",
+        "zh": "ST430Q01DA 含各地自定选项 03，与抽样字段 ST004D01T 来源不同。MALE 将女性和其他合并。指数现用两位特殊码。"
+      },
+      "variables": [
+        {
+          "name": "ST004D01T",
+          "construct": "gender",
+          "kind": "sampling",
+          "questions": {
+            "q": "ST430Q01DA p6"
+          },
+          "codebook": "2012",
+          "values": "sex",
+          "special": "all2"
+        },
+        {
+          "name": "MALE",
+          "construct": "gender",
+          "kind": "sampling",
+          "questions": {},
+          "codebook": "2020",
+          "values": "male",
+          "special": "all2"
+        },
+        {
+          "name": "ST255Q01JA",
+          "construct": "books",
+          "kind": "item",
+          "questions": {
+            "q": "ST255Q01JA p12"
+          },
+          "codebook": "2846",
+          "values": "books22",
+          "special": "all2"
+        },
+        {
+          "name": "ST034Q03TA",
+          "construct": "belonging",
+          "kind": "item",
+          "questions": {
+            "q": "ST034Q03TA p30"
+          },
+          "codebook": "3342",
+          "values": "agreement",
+          "special": "all"
+        },
+        {
+          "name": "BELONG",
+          "construct": "belonging",
+          "kind": "index",
+          "questions": {},
+          "codebook": "8324",
+          "values": "scale",
+          "special": "all2"
+        }
+      ],
+      "belonging": "located"
+    }
+  ],
+  "puf": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en"
+}

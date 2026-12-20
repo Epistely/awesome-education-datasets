@@ -27,7 +27,9 @@ class Tests(unittest.TestCase):
     def test_parity(self):
         for lang in ['en','zh']:
             for r in self.r:
-                body=render(self.r,lang)
+                cards={}
+                render(self.r,lang,cards)
+                body=cards[r['series']]
                 for k in ['variable','entry','evidence','checked']:self.assertIn(r[k],body)
     def test_invalid_doi(self):
         self.r[0]['paper_doi']='10.fake/abc';self.bad()
@@ -92,18 +94,23 @@ class Tests(unittest.TestCase):
         self.assertEqual((r['measure_type'],r['measure_source'],r['fee']),('construct','secondary','historical'))
     def test_navigation(self):
         for lang in ('en','zh'):
-            page=render(self.r,lang)
+            cards={}
+            home=render(self.r,lang,cards)
             for r in self.r:
-                self.assertEqual(page.count('id="ds-'+r['series']+'"'),1)
+                page=cards[r['series']]
+                self.assertIn('datasets/'+r['series']+'.md',home)
+                self.assertEqual(page.count('id="'+lang+'"'),1)
                 self.assertIn(r['paper_doi'],page)
                 self.assertIn(r['paper_source'] if r['series'] in ('ednet','dfe-spc') else 'https://doi.org/'+r['paper_doi'],page)
             for key in {r['category'] for r in self.r}:
-                self.assertEqual(page.count('id="cat-'+key+'"'),1)
-                self.assertIn('(#cat-'+key+')',page)
+                self.assertEqual(home.count('id="cat-'+key+'"'),1)
+                self.assertIn('(#cat-'+key+')',home)
     def test_scope_warnings(self):
         for lang in ('en','zh'):
             for r in self.r:
-                page=render(self.r,lang).split('id="ds-'+r['series']+'"')[1].split('---')[0]
+                cards={}
+                render(self.r,lang,cards)
+                page=cards[r['series']]
                 self.assertEqual('\n> ' in page,r['source_limits']!='none')
     def test_offline_hosts(self):
         from monitor import HOSTS, MANUAL

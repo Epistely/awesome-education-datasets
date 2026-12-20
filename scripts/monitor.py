@@ -33,7 +33,11 @@ if __name__=='__main__':
         if due(r,dt.date.today()):
             issues+=1
             print('review due',r['series'],r['edition'])
-    for u in sorted({urldefrag(r[k]).url for r in rows for k in LINKS}):
+    from links import cycle_urls
+    if due(dict(review='documented',checked=read('pisa')['checked']),dt.date.today()):
+        issues+=1
+        print('review due PISA documents')
+    for u in sorted({urldefrag(r[k]).url for r in rows for k in LINKS} | set(cycle_urls())):
         result='manual-policy' if urlsplit(u).hostname in MANUAL else ('offline' if '--dry-run' in sys.argv else probe(u))
         print(result,u)
         issues+=result not in ('responded','offline','manual-policy')

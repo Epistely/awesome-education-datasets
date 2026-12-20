@@ -82,7 +82,7 @@ class Distribution(unittest.TestCase):
             for page in root.rglob('*.md'):
                 for link in re.findall(r'\]\(([^)]*)\)',page.read_text()):
                     if not link.startswith(('https://','#')):
-                        target=(page.parent/link).resolve()
+                        target=(page.parent/link.split("#",1)[0]).resolve()
                         self.assertTrue(target.is_relative_to(root) and target.is_file(),link)
     def test_reference_parity(self):
         with (ROOT/'docs/publication-audit.csv').open(encoding='utf-8-sig') as f:
@@ -153,7 +153,7 @@ class Distribution(unittest.TestCase):
     def test_snapshot_targets(self):
         from links import inventory
         with (ROOT/'docs/link-audit.csv').open(encoding='utf-8-sig') as f:
-            self.assertEqual([x['URL'] for x in csv.DictReader(f)],list(inventory()))
+            self.assertEqual([x['URL'] for x in csv.DictReader(f)],list(inventory(include_cycles=False)))
     def test_link_snapshot(self):
         with (ROOT/'docs/link-audit.csv').open(encoding='utf-8-sig') as f:
             rows=list(csv.DictReader(f))

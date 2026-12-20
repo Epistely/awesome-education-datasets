@@ -62,3 +62,9 @@ Include the source changes, refreshed exports and a [changelog](CHANGELOG.md) en
 提交源文件及重新导出的文件。影响读者的变化请补充[版本记录](CHANGELOG.md)。维护者核查来源、双语一致性及测试。资料缺失的建议可保留待补。仅提交有权按 [MIT 许可](LICENSE)分享的内容，并遵守[权利说明](NOTICE.md)。
 
 [Editorial guide / 编辑规范](docs/standards.md) · [Maintenance / 维护手册](docs/maintenance.md)
+
+## Survey cycles · 调查轮次
+
+Edit [PISA source records](data/pisa.json) and follow the [model](docs/model.md). Regenerate the study guides and relational index with the catalogue. For a live comparison of public document hashes, run `python3 scripts/check_pisa.py` with curl installed. Investigate any mismatch before updating a fingerprint.
+
+请按[数据结构](docs/model.md)维护轮次源记录。详情页和关联索引随目录一并生成。安装 curl 后可运行上述命令在线比对文档指纹。出现差异时先核实响应和版本，再更新校验值。
