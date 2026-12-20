@@ -22,7 +22,7 @@
 
 |项目|选定版本|测量示例|获取方式|费用|
 |---|---|---|---|---|
-|[PISA](datasets/pisa.md)|2000–2025|学校归属感|直接下载|明确免费|
+|[PISA](datasets/pisa.md)|2000–2025|学校归属感|注册或认证|明确免费|
 |[TIMSS](datasets/timss.md#zh)|2023 · G4 · Ed. 1|数学水平基准|直接下载|明确免费|
 |[PIRLS](datasets/pirls.md#zh)|2021 · Ed. 2|整体阅读素养|直接下载|明确免费|
 |[ICCS](datasets/iccs.md#zh)|2022 · Ed. 2|公民知识|直接下载|未见收费说明|

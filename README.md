@@ -22,7 +22,7 @@ Find data for education research across **30 studies and statistical series**. S
 
 |Study|Release|Example measure|Access|Fees|
 |---|---|---|---|---|
-|[PISA](datasets/pisa.md)|2000–2025|School belonging|Direct download|Free|
+|[PISA](datasets/pisa.md)|2000–2025|School belonging|Registration|Free|
 |[TIMSS](datasets/timss.md)|2023 · G4 · Ed. 1|Mathematics benchmarks|Direct download|Free|
 |[PIRLS](datasets/pirls.md)|2021 · Ed. 2|Overall reading|Direct download|Free|
 |[ICCS](datasets/iccs.md)|2022 · Ed. 2|Civic knowledge|Direct download|Fee not stated|

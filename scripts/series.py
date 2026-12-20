@@ -23,10 +23,11 @@ def validate_pisa(data):
 
     need(datetime.date.fromisoformat(data['checked']) <= datetime.date.today(), 'date')
     need(official(data['index']) and official(data['policy']), 'OECD')
+    need(data['puf'] == 'https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en', 'PUF')
     need([c['year'] for c in data['cycles']] == YEARS, 'coverage')
     for c in data['cycles']:
         y = c['year']
-        need(official(c['archive']) and c['archive'].endswith('.zip'), y)
+        need(re.fullmatch(r'[A-Za-z0-9_]+\.zip',c['archive']), y)
         required = {'q','b','database'}
         if y < 2015:
             required.add('syntax')
@@ -83,10 +84,10 @@ def relations(rows, data):
     for c in data['cycles']:
         cid = 'pisa:'+str(c['year'])
         fid = cid+':student'
-        db['cycles'][cid] = dict(series='pisa', edition=str(c['year']), policy=data['policy'],
+        db['cycles'][cid] = dict(series='pisa', edition=str(c['year']), policy=data['puf'], general_policy=data['policy'],
                                  reference=cid+':database')
-        db['files'][fid] = dict(cycle=cid, kind='archive', url=c['archive'],
-                               name=c['archive'].split('/')[-1], listing=data['index'])
+        db['files'][fid] = dict(cycle=cid, kind='archive', url=c['documents']['database']['url'],
+                               name=c['archive'], listing=data['index'])
         for role, doc in c['documents'].items():
             db['references'][cid+':'+role] = dict(role=role, **doc)
         for v in c['variables']:
@@ -108,7 +109,8 @@ def overview(data):
         y = c['year']
         names = [v['name'] for v in c['variables'] if v['name'] != 'MALE']
         lines.append(f'|[{y}](pisa/{y}.md)|'+'|'.join(names+['—']*(4-len(names)))+'|')
-    lines.extend(['','**2000 → 2003** · Agreement coding reverses. 归属感单题的计分方向反转。',
+    lines.extend(['',f"[PUF registration and terms · 数据登记与专项条款]({data['puf']})",
+        '', '**2000 → 2003** · Agreement coding reverses. 归属感单题的计分方向反转。',
         '', '**2012** · Check booklet assignment. 核对分卷后再判断未作答原因。',
         '', '**2025** · Gender comes from sampling records. 公开性别字段来自抽样记录。',
         '', '[Model and scope · 结构与范围](../docs/model.md) · [JSON](../data/pisa.json)',
@@ -134,7 +136,7 @@ def guide(c, data):
     docs = c['documents']
     lines.append(' · '.join(f"[{DOCS[k]+(' A' if y==2012 and k=='q' else '')}]({docs[k]['url']})"
                             for k in DOCS if k in docs))
-    lines.append(f"[OECD file list 文件清单]({data['index']}) · `{c['archive'].split('/')[-1]}`")
+    lines.append(f"Student file 学生文件 · `{c['archive']}`")
     lines.append('## Field guide · 字段对照')
     lines.append(('Worksheet 工作表 · `'+c['sheet']+'` · row 行' if c['sheet'] else 'Codebook PDF · page 页')+
                  '  /  Q = student form 学生卷 · p = PDF page 页' if y!=2012 else 'Codebook PDF · page 页 / A, B, C, UH = booklet 卷别 · p = PDF page 页')
@@ -151,7 +153,8 @@ def guide(c, data):
                      'Special codes 特殊码 · '+describe(data['special'][v['special']]))
     lines.extend(['Check system missing separately. A single response cannot substitute for a scaled index. 核对系统缺失。单题回答与量表指数不可互换。',
         '## Access and citation · 获取与引用',
-        f"[OECD §3]({data['policy']}) · Cite the dataset and preserve attribution downstream. Check file-specific conditions and third-party rights. Separate instrument permissions may apply.",
-        '从官方数据库进入，按页面提示获取文件。引用数据并向后续使用者传递署名要求。另核文件条款、第三方权利及问卷授权。未核实独立签署协议。',
+        f"[PISA PUF §§1–4, 9 · 登记与专项条款]({data['puf']}) · [OECD §3]({data['policy']})",
+        'Register through the database and review the current terms. Protect files, do not share them with third parties or attempt identification. Report only non-identifying aggregates and credit OECD as specified.',
+        '通过数据库登记并确认现行条款。须保护文件，禁止向第三方提供数据或尝试再识别。仅报告无法识别个体和学校的汇总结果，按指定方式注明 OECD 来源。',
         f"Source · OECD, PISA {y} database, student questionnaire file. Documentation checked 文档核查 {data['checked']} · [SHA-256](../../data/pisa.json)"])
     return '\n\n'.join(lines)+'\n'

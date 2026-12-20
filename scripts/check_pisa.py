@@ -26,7 +26,7 @@ def main():
         listing = b''
     for c in data['cycles']:
         year = c['year']
-        if c['archive'].encode() not in listing:
+        if ('/'+c['archive']+'"').encode() not in listing:
             problems.append((year,'listing'))
         for k,doc in c['documents'].items():
             if 'sha256' not in doc:

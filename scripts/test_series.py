@@ -49,7 +49,12 @@ class Series(unittest.TestCase):
                     hashes.append(doc['sha256'])
             for v in c['variables']:
                 self.assertIn(v['name'],page)
-            self.assertNotIn(c['archive'],page)
+            self.assertIn(c['archive'],page)
+            self.assertNotIn('.zip)',page)
+            self.assertIn(self.data['puf'],page)
+            self.assertEqual(read('relations')['cycles'][f'pisa:{y}']['policy'],self.data['puf'])
+        self.assertEqual(self.rows[0]['access'],'registration')
+        self.assertEqual(self.rows[0]['rights'],'OECD-PISA-PUF')
         self.assertEqual(len(set(hashes)),26)
 
     def field(self,y,name):

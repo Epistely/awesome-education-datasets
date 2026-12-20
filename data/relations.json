@@ -330,55 +330,64 @@
     "pisa:2000": {
       "series": "pisa",
       "edition": "2000",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2000:database"
     },
     "pisa:2003": {
       "series": "pisa",
       "edition": "2003",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2003:database"
     },
     "pisa:2006": {
       "series": "pisa",
       "edition": "2006",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2006:database"
     },
     "pisa:2009": {
       "series": "pisa",
       "edition": "2009",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2009:database"
     },
     "pisa:2012": {
       "series": "pisa",
       "edition": "2012",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2012:database"
     },
     "pisa:2015": {
       "series": "pisa",
       "edition": "2015",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2015:database"
     },
     "pisa:2018": {
       "series": "pisa",
       "edition": "2018",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2018:database"
     },
     "pisa:2022": {
       "series": "pisa",
       "edition": "2022",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2022:database"
     },
     "pisa:2025": {
       "series": "pisa",
       "edition": "2025",
-      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "policy": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en",
+      "general_policy": "https://www.oecd.org/en/about/terms-conditions.html",
       "reference": "pisa:2025:database"
     }
   },
@@ -647,63 +656,63 @@
     "pisa:2000:student": {
       "cycle": "pisa:2000",
       "kind": "archive",
-      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/data-sets-in-txt-formats/intstud_read.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2000-database.html",
       "name": "intstud_read.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2003:student": {
       "cycle": "pisa:2003",
       "kind": "archive",
-      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/data-sets-in-txt-formats/INT_stui_2003_v2.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2003-database.html",
       "name": "INT_stui_2003_v2.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2006:student": {
       "cycle": "pisa:2006",
       "kind": "archive",
-      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/data-sets-in-txt-format/INT_Stu06_Dec07.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2006-database.html",
       "name": "INT_Stu06_Dec07.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2009:student": {
       "cycle": "pisa:2009",
       "kind": "archive",
-      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/data-sets-in-txt-format/INT_STQ09_DEC11.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2009-database.html",
       "name": "INT_STQ09_DEC11.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2012:student": {
       "cycle": "pisa:2012",
       "kind": "archive",
-      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/data-sets-in-txt-format/INT_STU12_DEC03.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2012-database.html",
       "name": "INT_STU12_DEC03.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2015:student": {
       "cycle": "pisa:2015",
       "kind": "archive",
-      "url": "https://webfs.oecd.org/pisa/PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2015-database.html",
       "name": "PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2018:student": {
       "cycle": "pisa:2018",
       "kind": "archive",
-      "url": "https://webfs.oecd.org/pisa2018/SPSS_STU_QQQ.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2018-database.html",
       "name": "SPSS_STU_QQQ.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2022:student": {
       "cycle": "pisa:2022",
       "kind": "archive",
-      "url": "https://webfs.oecd.org/pisa2022/STU_QQQ_SPSS.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2022-database.html",
       "name": "STU_QQQ_SPSS.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     },
     "pisa:2025:student": {
       "cycle": "pisa:2025",
       "kind": "archive",
-      "url": "https://webfs.oecd.org/pisa2022/2025/CY09_MS_STU_PUF.zip",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2025-database.html",
       "name": "CY09_MS_STU_PUF.zip",
       "listing": "https://webfs.oecd.org/pisa2022/index.html"
     }

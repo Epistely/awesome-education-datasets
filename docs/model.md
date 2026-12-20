@@ -39,8 +39,13 @@ for v in db["variables"].values():
 - PISA 核查国际主调查学生卷的选定变量。2000 年定位阅读数据包，至 2012 年另查 SPSS 导入语法。文件名来自官方清单，未读取或分发个人级记录。各地改编、其他问卷与认知测验不在此次范围内。
 - Resolve values and special keys against the corresponding dictionaries in pisa.json. PDF page and spreadsheet row numbers start at one. The DOC uses question numbers. Special labels follow the source, with numeric equivalents for software missing values. Inspect system missing, routing, weights and design before analysis. Matching field names alone do not establish trend comparability.
 - 按同名字典解析 values 与 special。PDF 页序与工作表行号从 1 起算，DOC 用题号。特殊码记录数值表示，软件中可能另用缺失标签。分析前须核对系统缺失、跳答、分卷、权重与抽样设计。跨轮次比较还须检查量尺和测量等值性。
-- OECD data terms are a general baseline. Review notices on the release and the actual download path. This review does not certify a separate file agreement or rights to reuse instrument text. [Rights](../NOTICE.md)
-- OECD 通用数据条款仅作基准，使用前仍应在发布页和下载流程中确认附加条件。未确认独立文件协议，也未取得问卷全文再发布授权。见[权利说明](../NOTICE.md)。
+## PISA public use files · 专项使用条件
+
+[Registration and terms · 登记与条款](../datasets/pisa.md) · [Rights · 权利说明](../NOTICE.md)
+
+The current PUF form covers the institution, requester and permitted users. Supply institutional contacts and project information. Read the notice before agreeing. Sections 1–4 restrict sharing and linkage, require safeguards and prompt incident reporting, and specify attribution for non-identifying results. Check sections 5–9 for liability, disputes and changes. The catalogue policy field keeps the general OECD source. Each PISA cycle links to the specific current terms in the relational index. These conditions do not establish historical agreements or questionnaire reproduction rights.
+
+现行 PUF 表单适用于机构、申请者及获准使用者。登记前阅读个人信息告知，按要求填写机构、联系方式和项目资料。第 1–4 节禁止向第三方提供数据、识别性链接与再识别，要求安全保管，发现再识别风险应通知 OECD，实际或疑似安全事件须立即报告。发表汇总结果须防止识别学生或学校，并按第 3 节署名。第 5–9 节涉及责任、争议与条款修订。原目录 policy 保留通用条款，关联索引各轮 policy 指向现行专项表单。不能据此追溯历年协议或推定问卷转载权。
 
 ## Maintenance · 维护
 

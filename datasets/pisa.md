@@ -20,6 +20,8 @@ Select a year for source documents, response codes and exclusions. A dash means 
 |[2003](pisa/2003.md)|ST03Q01|ST19Q01|ST27Q03|BELONG|
 |[2000](pisa/2000.md)|ST03Q01|ST37Q01|ST31Q03|BELONG|
 
+[PUF registration and terms · 数据登记与专项条款](https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en)
+
 **2000 → 2003** · Agreement coding reverses. 归属感单题的计分方向反转。
 
 **2012** · Check booklet assignment. 核对分卷后再判断未作答原因。
@@ -44,8 +46,8 @@ Volume II, ST034 student item block
 
 The six items and the derived BELONG index refer to PISA 2022 here. The PISA 2025 database provides public files in SAS and SPSS formats. Check its codebook, item wording and scale comparability before comparing cycles. The 2025 technical report is still a draft.
 
-**Access**　Direct download · Free<br>
-OECD §3 requires attribution, including downstream attribution. Check dataset and third-party exceptions.
+**Access**　Registration · Free<br>
+Use the database download form. Register institutional and project details and accept the PISA public use file (PUF) terms. Do not share files or attempt identification. Report non-identifying aggregates with OECD attribution. General OECD data terms also apply.
 
 [Provider](https://www.oecd.org/en/data/datasets/pisa-2022-database.html) · [Measure](https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html) · [Context](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html) · [Terms](https://www.oecd.org/en/about/terms-conditions.html) · [Fees](https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html) · [PISA 2025 database and codebook](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)
 
@@ -76,8 +78,8 @@ Document review 2026-12-20　 ·　 [Assessments](../README.md#cat-assessment)
 
 本例的六个题项和 BELONG 派生指数对应 PISA 2022。PISA 2025 已提供 SAS 和 SPSS 格式的公开数据。跨轮次分析前应核对 2025 代码本、题目措辞和量表可比性。2025 技术报告目前为初稿。
 
-**数据获取**　直接下载 · 明确免费<br>
-OECD 第 3 节要求署名并传递署名要求。另查数据集例外与第三方权利。
+**数据获取**　注册或认证 · 明确免费<br>
+请从数据库下载表单登记机构、联系方式与项目资料，阅读并同意 PISA 公开使用文件（PUF）专项条款。不得向第三方提供文件或尝试再识别。仅报告无法识别个人和学校的汇总结果，注明 OECD 来源。另适用 OECD 通用数据条款。
 
 [数据入口](https://www.oecd.org/en/data/datasets/pisa-2022-database.html) · [测量依据](https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html) · [背景资料](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html) · [使用条款](https://www.oecd.org/en/about/terms-conditions.html) · [费用依据](https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html) · [PISA 2025 数据库与代码本](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)
 

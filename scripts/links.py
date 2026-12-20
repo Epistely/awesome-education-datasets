@@ -7,6 +7,7 @@ def cycle_urls():
     data=read('pisa')
     yield data['index']
     yield data['policy']
+    yield data['puf']
     for c in data['cycles']:
         for doc in c['documents'].values():
             yield doc['url']

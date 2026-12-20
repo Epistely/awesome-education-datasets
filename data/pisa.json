@@ -142,7 +142,7 @@
   "cycles": [
     {
       "year": 2000,
-      "archive": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/data-sets-in-txt-formats/intstud_read.zip",
+      "archive": "intstud_read.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2000-database.html"
@@ -213,7 +213,7 @@
     },
     {
       "year": 2003,
-      "archive": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/data-sets-in-txt-formats/INT_stui_2003_v2.zip",
+      "archive": "INT_stui_2003_v2.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2003-database.html"
@@ -284,7 +284,7 @@
     },
     {
       "year": 2006,
-      "archive": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/data-sets-in-txt-format/INT_Stu06_Dec07.zip",
+      "archive": "INT_Stu06_Dec07.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2006-database.html"
@@ -335,7 +335,7 @@
     },
     {
       "year": 2009,
-      "archive": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/data-sets-in-txt-format/INT_STQ09_DEC11.zip",
+      "archive": "INT_STQ09_DEC11.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2009-database.html"
@@ -386,7 +386,7 @@
     },
     {
       "year": 2012,
-      "archive": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/data-sets-in-txt-format/INT_STU12_DEC03.zip",
+      "archive": "INT_STU12_DEC03.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2012-database.html"
@@ -476,7 +476,7 @@
     },
     {
       "year": 2015,
-      "archive": "https://webfs.oecd.org/pisa/PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
+      "archive": "PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2015-database.html"
@@ -543,7 +543,7 @@
     },
     {
       "year": 2018,
-      "archive": "https://webfs.oecd.org/pisa2018/SPSS_STU_QQQ.zip",
+      "archive": "SPSS_STU_QQQ.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2018-database.html"
@@ -610,7 +610,7 @@
     },
     {
       "year": 2022,
-      "archive": "https://webfs.oecd.org/pisa2022/STU_QQQ_SPSS.zip",
+      "archive": "STU_QQQ_SPSS.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2022-database.html"
@@ -677,7 +677,7 @@
     },
     {
       "year": 2025,
-      "archive": "https://webfs.oecd.org/pisa2022/2025/CY09_MS_STU_PUF.zip",
+      "archive": "CY09_MS_STU_PUF.zip",
       "documents": {
         "database": {
           "url": "https://www.oecd.org/en/data/datasets/pisa-2025-database.html"
@@ -751,5 +751,6 @@
       ],
       "belonging": "located"
     }
-  ]
+  ],
+  "puf": "https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en"
 }
