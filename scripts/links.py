@@ -3,7 +3,15 @@ from catalog import ROOT, LINKS, read
 from urllib.parse import urldefrag
 import csv,re
 
-def inventory():
+def cycle_urls():
+    data=read('pisa')
+    yield data['index']
+    yield data['policy']
+    for c in data['cycles']:
+        for doc in c['documents'].values():
+            yield doc['url']
+
+def inventory(include_cycles=True):
     used={}
     def add(url,where):
         used.setdefault(urldefrag(url).url,set()).add(where)
@@ -21,6 +29,8 @@ def inventory():
                 for v in row:
                     if v.startswith('https://'):add(v,p.name)
     add(read("schema")["$schema"],"schema")
+    if include_cycles:
+        for url in cycle_urls():add(url,"pisa.documents")
     return dict(sorted(used.items()))
 if __name__=='__main__':
     for url in inventory():print(url)

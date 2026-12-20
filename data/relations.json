@@ -1,0 +1,2278 @@
+{
+  "series": {
+    "pisa": {
+      "provider": "OECD",
+      "name": "PISA",
+      "paper": "doi:10.3389/fpsyg.2026.1875261",
+      "example": "pisa:2022"
+    },
+    "timss": {
+      "provider": "IEA / Boston College",
+      "name": "TIMSS",
+      "paper": "doi:10.1007/s11858-026-01773-9",
+      "example": "timss:example"
+    },
+    "pirls": {
+      "provider": "IEA / Boston College",
+      "name": "PIRLS",
+      "paper": "doi:10.1186/s40536-024-00233-8",
+      "example": "pirls:example"
+    },
+    "iccs": {
+      "provider": "IEA",
+      "name": "ICCS",
+      "paper": "doi:10.21676/23897856.6850",
+      "example": "iccs:example"
+    },
+    "icils": {
+      "provider": "IEA",
+      "name": "ICILS",
+      "paper": "doi:10.1007/s10758-025-09935-6",
+      "example": "icils:example"
+    },
+    "piaac": {
+      "provider": "OECD",
+      "name": "PIAAC",
+      "paper": "doi:10.1186/s40536-026-00334-6",
+      "example": "piaac:example"
+    },
+    "talis": {
+      "provider": "OECD",
+      "name": "TALIS",
+      "paper": "doi:10.1007/s40299-024-00846-1",
+      "example": "talis:example"
+    },
+    "sses": {
+      "provider": "OECD",
+      "name": "SSES",
+      "paper": "doi:10.1007/s11482-026-10567-w",
+      "example": "sses:example"
+    },
+    "hbsc": {
+      "provider": "HBSC network / WHO Europe",
+      "name": "HBSC",
+      "paper": "doi:10.1111/ijpo.70067",
+      "example": "hbsc:example"
+    },
+    "gshs": {
+      "provider": "WHO / CDC / Indonesia",
+      "name": "GSHS",
+      "paper": "doi:10.1515/ijamh-2019-0064",
+      "example": "gshs:example"
+    },
+    "cgss": {
+      "provider": "Renmin University of China",
+      "name": "CGSS",
+      "paper": "doi:10.1186/s40711-025-00243-1",
+      "example": "cgss:example"
+    },
+    "cfps": {
+      "provider": "Peking University",
+      "name": "CFPS",
+      "paper": "doi:10.3390/bs16060860",
+      "example": "cfps:example"
+    },
+    "ceps": {
+      "provider": "Renmin University of China",
+      "name": "CEPS",
+      "paper": "doi:10.1007/s11113-024-09863-w",
+      "example": "ceps:example"
+    },
+    "charls": {
+      "provider": "Peking University",
+      "name": "CHARLS",
+      "paper": "doi:10.1093/ije/dys203",
+      "example": "charls:example"
+    },
+    "clhls": {
+      "provider": "Peking University",
+      "name": "CLHLS",
+      "paper": "doi:10.1186/s12877-018-0785-4",
+      "example": "clhls:example"
+    },
+    "mcs": {
+      "provider": "UCL Centre for Longitudinal Studies",
+      "name": "MCS",
+      "paper": "doi:10.1016/j.eclinm.2018.12.005",
+      "example": "mcs:example"
+    },
+    "nlsy97": {
+      "provider": "US Bureau of Labor Statistics",
+      "name": "NLSY97",
+      "paper": "doi:10.1353/dem.0.0078",
+      "example": "nlsy97:example"
+    },
+    "ipeds": {
+      "provider": "NCES",
+      "name": "IPEDS",
+      "paper": "doi:10.1057/s41307-024-00381-0",
+      "example": "ipeds:example"
+    },
+    "ccd": {
+      "provider": "NCES",
+      "name": "CCD",
+      "paper": "doi:10.1038/s41598-024-71578-x",
+      "example": "ccd:example"
+    },
+    "dfe-spc": {
+      "provider": "Department for Education",
+      "name": "DfE-SPC",
+      "paper": "doi:10.23889/ijpds.v4i1.1101",
+      "example": "dfe-spc:example"
+    },
+    "stars": {
+      "provider": "A. Fitzpatrick, A. Lucas & S. Beg",
+      "name": "STARS",
+      "paper": "doi:10.1080/19439342.2021.2024589",
+      "example": "stars:example"
+    },
+    "egrs-ii": {
+      "provider": "South African DBE / University of the Witwatersrand",
+      "name": "EGRS-II",
+      "paper": "doi:10.1016/j.jdeveco.2021.102815",
+      "example": "egrs-ii:example"
+    },
+    "sihr": {
+      "provider": "B. Özler, S. Baird, C. McIntosh & E. Chirwa",
+      "name": "SIHR",
+      "paper": "doi:10.1016/j.jdeveco.2019.04.004",
+      "example": "sihr:example"
+    },
+    "oulad": {
+      "provider": "The Open University / UCI",
+      "name": "OULAD",
+      "paper": "doi:10.1038/sdata.2017.171",
+      "example": "oulad:example"
+    },
+    "ednet": {
+      "provider": "Riiid",
+      "name": "EdNet",
+      "paper": "doi:10.1007/978-3-030-52240-7_13",
+      "example": "ednet:example"
+    },
+    "assistments": {
+      "provider": "ASSISTments research team",
+      "name": "ASSISTments",
+      "paper": "doi:10.3389/fpsyg.2023.1150329",
+      "example": "assistments:example"
+    },
+    "epm": {
+      "provider": "University of Genoa / UCI",
+      "name": "EPM",
+      "paper": "doi:10.1007/978-3-319-24258-3_26",
+      "example": "epm:example"
+    },
+    "wdi": {
+      "provider": "World Bank / UNESCO UIS",
+      "name": "WDI",
+      "paper": "doi:10.1057/s41599-026-06967-w",
+      "example": "wdi:example"
+    },
+    "uis": {
+      "provider": "UNESCO Institute for Statistics",
+      "name": "UIS",
+      "paper": "doi:10.1111/rssc.12595",
+      "example": "uis:example"
+    },
+    "hdro": {
+      "provider": "UNDP Human Development Report Office",
+      "name": "HDRO",
+      "paper": "doi:10.1038/sdata.2019.38",
+      "example": "hdro:example"
+    }
+  },
+  "cycles": {
+    "timss:example": {
+      "series": "timss",
+      "edition": "2023 · G4 · Ed. 1",
+      "policy": "https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf"
+    },
+    "pirls:example": {
+      "series": "pirls",
+      "edition": "2021 · Ed. 2",
+      "policy": "https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf"
+    },
+    "iccs:example": {
+      "series": "iccs",
+      "edition": "2022 · Ed. 2",
+      "policy": "https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf"
+    },
+    "icils:example": {
+      "series": "icils",
+      "edition": "2023 · Ed. 2",
+      "policy": "https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf"
+    },
+    "piaac:example": {
+      "series": "piaac",
+      "edition": "2023 · Cycle 2",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html"
+    },
+    "talis:example": {
+      "series": "talis",
+      "edition": "2018 · ISCED 2",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html"
+    },
+    "sses:example": {
+      "series": "sses",
+      "edition": "2023 · Round 2",
+      "policy": "https://www.oecd.org/en/data/datasets/SSES-Round-2-Database.html"
+    },
+    "hbsc:example": {
+      "series": "hbsc",
+      "edition": "2021/22 · Browser",
+      "policy": "https://www.hbsc.org/data/"
+    },
+    "gshs:example": {
+      "series": "gshs",
+      "edition": "2015 · IDN v01 · Java",
+      "policy": "https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description"
+    },
+    "cgss:example": {
+      "series": "cgss",
+      "edition": "2015 · CSSD v2.0",
+      "policy": "https://cssd.ruc.edu.cn/api/v1/hub/licenses/3/preview"
+    },
+    "cfps:example": {
+      "series": "cfps",
+      "edition": "2022",
+      "policy": "https://www.isss.pku.edu.cn/cfps/sjzx/yhsyxy/7e0dd1025b004c0c8fb0188e19ae0e4f.htm"
+    },
+    "ceps:example": {
+      "series": "ceps",
+      "edition": "2013/14 · CSSD v1.0 · G9",
+      "policy": "https://cssd.ruc.edu.cn/api/v1/hub/licenses/3/preview"
+    },
+    "charls:example": {
+      "series": "charls",
+      "edition": "2011 · Baseline",
+      "policy": "https://charls.pku.edu.cn/Faq/cjwt.htm"
+    },
+    "clhls:example": {
+      "series": "clhls",
+      "edition": "1998–2018 · V2 · 2008/09",
+      "policy": "https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi%3A10.18170%2FDVN%2FWBO7LK&version=2.0"
+    },
+    "mcs:example": {
+      "series": "mcs",
+      "edition": "2015–16 · Sweep 6 · SN 8156",
+      "policy": "https://ukdataservice.ac.uk/find-data/access-conditions/safeguarded-access/"
+    },
+    "nlsy97:example": {
+      "series": "nlsy97",
+      "edition": "1997–2021 · R1–20",
+      "policy": "https://www.nlsinfo.org/content/getting-started/accessing-data"
+    },
+    "ipeds:example": {
+      "series": "ipeds",
+      "edition": "Fall 2023 · Final",
+      "policy": "https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023"
+    },
+    "ccd:example": {
+      "series": "ccd",
+      "edition": "2022/23 · v1a",
+      "policy": "https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151"
+    },
+    "dfe-spc:example": {
+      "series": "dfe-spc",
+      "edition": "2023/24",
+      "policy": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore"
+    },
+    "stars:example": {
+      "series": "stars",
+      "edition": "2019 · Endline v01",
+      "policy": "https://microdata.worldbank.org/catalog/5943"
+    },
+    "egrs-ii:example": {
+      "series": "egrs-ii",
+      "edition": "2019 · Wave 4 · v01",
+      "policy": "https://microdata.worldbank.org/catalog/3863"
+    },
+    "sihr:example": {
+      "series": "sihr",
+      "edition": "2012 · Round 4 · v02",
+      "policy": "https://microdata.worldbank.org/index.php/catalog/3778"
+    },
+    "oulad:example": {
+      "series": "oulad",
+      "edition": "UCI 349 · 2015",
+      "policy": "https://archive.ics.uci.edu/dataset/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset"
+    },
+    "ednet:example": {
+      "series": "ednet",
+      "edition": "KT1",
+      "policy": "https://github.com/riiid/ednet"
+    },
+    "assistments:example": {
+      "series": "assistments",
+      "edition": "2009/10 · Skill Builder",
+      "policy": "https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010"
+    },
+    "epm:example": {
+      "series": "epm",
+      "edition": "UCI 346 · 2015",
+      "policy": "https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset"
+    },
+    "wdi:example": {
+      "series": "wdi",
+      "edition": "SE.SEC.ENRR · 1970–2025",
+      "policy": "https://data.worldbank.org/indicator/SE.SEC.ENRR"
+    },
+    "uis:example": {
+      "series": "uis",
+      "edition": "SDG 4.1.2 · 2026-11 bulk",
+      "policy": "https://databrowser.uis.unesco.org/terms-and-conditions"
+    },
+    "hdro:example": {
+      "series": "hdro",
+      "edition": "HDR 2025 · 1990–2023",
+      "policy": "https://hdr.undp.org/terms-use"
+    },
+    "pisa:2000": {
+      "series": "pisa",
+      "edition": "2000",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2000:database"
+    },
+    "pisa:2003": {
+      "series": "pisa",
+      "edition": "2003",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2003:database"
+    },
+    "pisa:2006": {
+      "series": "pisa",
+      "edition": "2006",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2006:database"
+    },
+    "pisa:2009": {
+      "series": "pisa",
+      "edition": "2009",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2009:database"
+    },
+    "pisa:2012": {
+      "series": "pisa",
+      "edition": "2012",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2012:database"
+    },
+    "pisa:2015": {
+      "series": "pisa",
+      "edition": "2015",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2015:database"
+    },
+    "pisa:2018": {
+      "series": "pisa",
+      "edition": "2018",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2018:database"
+    },
+    "pisa:2022": {
+      "series": "pisa",
+      "edition": "2022",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2022:database"
+    },
+    "pisa:2025": {
+      "series": "pisa",
+      "edition": "2025",
+      "policy": "https://www.oecd.org/en/about/terms-conditions.html",
+      "reference": "pisa:2025:database"
+    }
+  },
+  "files": {
+    "timss:example:source": {
+      "cycle": "timss:example",
+      "kind": "logical",
+      "url": "https://www.iea.nl/data-tools/repository/timss",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "pirls:example:source": {
+      "cycle": "pirls:example",
+      "kind": "logical",
+      "url": "https://www.iea.nl/data-tools/repository/pirls",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "iccs:example:source": {
+      "cycle": "iccs:example",
+      "kind": "logical",
+      "url": "https://www.iea.nl/data-tools/repository/iccs",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "icils:example:source": {
+      "cycle": "icils:example",
+      "kind": "logical",
+      "url": "https://www.iea.nl/data-tools/repository/icils",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "piaac:example:source": {
+      "cycle": "piaac:example",
+      "kind": "logical",
+      "url": "https://www.oecd.org/en/data/datasets/piaac-2nd-cycle-database.html",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "talis:example:source": {
+      "cycle": "talis:example",
+      "kind": "logical",
+      "url": "https://www.oecd.org/en/data/datasets/talis-2018-database.html",
+      "unit": {
+        "en": "Teacher",
+        "zh": "教师"
+      }
+    },
+    "sses:example:source": {
+      "cycle": "sses:example",
+      "kind": "logical",
+      "url": "https://www.oecd.org/en/data/datasets/SSES-Round-2-Database.html",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "hbsc:example:source": {
+      "cycle": "hbsc:example",
+      "kind": "logical",
+      "url": "https://data-browser.hbsc.org/measure/schoolwork-pressure/",
+      "unit": {
+        "en": "Jurisdiction × age × gender",
+        "zh": "地区 × 年龄 × 性别"
+      }
+    },
+    "gshs:example:source": {
+      "cycle": "gshs:example",
+      "kind": "logical",
+      "url": "https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "cgss:example:source": {
+      "cycle": "cgss:example",
+      "kind": "logical",
+      "url": "https://cssd.ruc.edu.cn/dataset/70?versionNo=2.0",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "cfps:example:source": {
+      "cycle": "cfps:example",
+      "kind": "logical",
+      "url": "https://www.isss.pku.edu.cn/cfps/en/data/public/index.htm",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "ceps:example:source": {
+      "cycle": "ceps:example",
+      "kind": "logical",
+      "url": "https://cssd.ruc.edu.cn/dataset/144?versionNo=1.0",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "charls:example:source": {
+      "cycle": "charls:example",
+      "kind": "logical",
+      "url": "https://charls.pku.edu.cn/sj/a2011nqgjxdc.htm",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "clhls:example:source": {
+      "cycle": "clhls:example",
+      "kind": "logical",
+      "url": "https://opendata.pku.edu.cn/file.xhtml?fileId=10357",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "mcs:example:source": {
+      "cycle": "mcs:example",
+      "kind": "logical",
+      "url": "https://cls.ucl.ac.uk/cls-studies/millennium-cohort-study/mcs-age-14-sweep/",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "nlsy97:example:source": {
+      "cycle": "nlsy97:example",
+      "kind": "logical",
+      "url": "https://www.nlsinfo.org/content/getting-started/accessing-data",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "ipeds:example:source": {
+      "cycle": "ipeds:example",
+      "kind": "logical",
+      "url": "https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023",
+      "unit": {
+        "en": "Institution × enrolment group",
+        "zh": "院校 × 注册学生组"
+      }
+    },
+    "ccd:example:source": {
+      "cycle": "ccd:example",
+      "kind": "logical",
+      "url": "https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151",
+      "unit": {
+        "en": "School × membership group",
+        "zh": "学校 × 学籍分组"
+      }
+    },
+    "dfe-spc:example:source": {
+      "cycle": "dfe-spc:example",
+      "kind": "logical",
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore",
+      "unit": {
+        "en": "Region × year",
+        "zh": "地区 × 年份"
+      }
+    },
+    "stars:example:source": {
+      "cycle": "stars:example",
+      "kind": "logical",
+      "url": "https://microdata.worldbank.org/catalog/5943",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "egrs-ii:example:source": {
+      "cycle": "egrs-ii:example",
+      "kind": "logical",
+      "url": "https://microdata.worldbank.org/catalog/3863",
+      "unit": {
+        "en": "Student",
+        "zh": "学生"
+      }
+    },
+    "sihr:example:source": {
+      "cycle": "sihr:example",
+      "kind": "logical",
+      "url": "https://microdata.worldbank.org/index.php/catalog/3778",
+      "unit": {
+        "en": "Person",
+        "zh": "个人"
+      }
+    },
+    "oulad:example:source": {
+      "cycle": "oulad:example",
+      "kind": "logical",
+      "url": "https://archive.ics.uci.edu/dataset/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset",
+      "unit": {
+        "en": "Student × module presentation × resource × day",
+        "zh": "学生 × 模块开课批次 × 资源 × 日"
+      }
+    },
+    "ednet:example:source": {
+      "cycle": "ednet:example",
+      "kind": "logical",
+      "url": "https://github.com/riiid/ednet",
+      "unit": {
+        "en": "Learner × answer event",
+        "zh": "学习者 × 作答事件"
+      }
+    },
+    "assistments:example:source": {
+      "cycle": "assistments:example",
+      "kind": "logical",
+      "url": "https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010",
+      "unit": {
+        "en": "Learner × problem record",
+        "zh": "学习者 × 题目记录"
+      }
+    },
+    "epm:example:source": {
+      "cycle": "epm:example",
+      "kind": "logical",
+      "url": "https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset",
+      "unit": {
+        "en": "Student × session × activity",
+        "zh": "学生 × 实验场次 × 活动"
+      }
+    },
+    "wdi:example:source": {
+      "cycle": "wdi:example",
+      "kind": "logical",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.ENRR",
+      "unit": {
+        "en": "Economy × year",
+        "zh": "经济体 × 年份"
+      }
+    },
+    "uis:example:source": {
+      "cycle": "uis:example",
+      "kind": "logical",
+      "url": "https://databrowser.uis.unesco.org/resources/bulk",
+      "unit": {
+        "en": "Country × level × year",
+        "zh": "国家 × 学段 × 年份"
+      }
+    },
+    "hdro:example:source": {
+      "cycle": "hdro:example",
+      "kind": "logical",
+      "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+      "unit": {
+        "en": "Economy × year",
+        "zh": "经济体 × 年份"
+      }
+    },
+    "pisa:2000:student": {
+      "cycle": "pisa:2000",
+      "kind": "archive",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/data-sets-in-txt-formats/intstud_read.zip",
+      "name": "intstud_read.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2003:student": {
+      "cycle": "pisa:2003",
+      "kind": "archive",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/data-sets-in-txt-formats/INT_stui_2003_v2.zip",
+      "name": "INT_stui_2003_v2.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2006:student": {
+      "cycle": "pisa:2006",
+      "kind": "archive",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/data-sets-in-txt-format/INT_Stu06_Dec07.zip",
+      "name": "INT_Stu06_Dec07.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2009:student": {
+      "cycle": "pisa:2009",
+      "kind": "archive",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/data-sets-in-txt-format/INT_STQ09_DEC11.zip",
+      "name": "INT_STQ09_DEC11.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2012:student": {
+      "cycle": "pisa:2012",
+      "kind": "archive",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/data-sets-in-txt-format/INT_STU12_DEC03.zip",
+      "name": "INT_STU12_DEC03.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2015:student": {
+      "cycle": "pisa:2015",
+      "kind": "archive",
+      "url": "https://webfs.oecd.org/pisa/PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
+      "name": "PUF_SPSS_COMBINED_CMB_STU_QQQ.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2018:student": {
+      "cycle": "pisa:2018",
+      "kind": "archive",
+      "url": "https://webfs.oecd.org/pisa2018/SPSS_STU_QQQ.zip",
+      "name": "SPSS_STU_QQQ.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2022:student": {
+      "cycle": "pisa:2022",
+      "kind": "archive",
+      "url": "https://webfs.oecd.org/pisa2022/STU_QQQ_SPSS.zip",
+      "name": "STU_QQQ_SPSS.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    },
+    "pisa:2025:student": {
+      "cycle": "pisa:2025",
+      "kind": "archive",
+      "url": "https://webfs.oecd.org/pisa2022/2025/CY09_MS_STU_PUF.zip",
+      "name": "CY09_MS_STU_PUF.zip",
+      "listing": "https://webfs.oecd.org/pisa2022/index.html"
+    }
+  },
+  "constructs": {
+    "gender": {
+      "en": "Recorded sex or gender",
+      "zh": "性别记录"
+    },
+    "books": {
+      "en": "Books at home",
+      "zh": "家庭藏书量"
+    },
+    "belonging": {
+      "en": "School belonging",
+      "zh": "学校归属感"
+    },
+    "timss:topic": {
+      "en": "Mathematics benchmarks",
+      "zh": "数学水平基准"
+    },
+    "pirls:topic": {
+      "en": "Overall reading",
+      "zh": "整体阅读素养"
+    },
+    "iccs:topic": {
+      "en": "Civic knowledge",
+      "zh": "公民知识"
+    },
+    "icils:topic": {
+      "en": "Computer and information literacy",
+      "zh": "计算机与信息素养"
+    },
+    "piaac:topic": {
+      "en": "Adult literacy",
+      "zh": "成人读写素养"
+    },
+    "talis:topic": {
+      "en": "Teacher job satisfaction",
+      "zh": "教师工作满意度"
+    },
+    "sses:topic": {
+      "en": "Persistence",
+      "zh": "坚持性"
+    },
+    "hbsc:topic": {
+      "en": "Schoolwork pressure",
+      "zh": "课业压力"
+    },
+    "gshs:topic": {
+      "en": "Bullying modality",
+      "zh": "欺凌方式"
+    },
+    "cgss:topic": {
+      "en": "Highest level attended",
+      "zh": "最高就读层次"
+    },
+    "cfps:topic": {
+      "en": "Years of schooling",
+      "zh": "受教育年限"
+    },
+    "ceps:topic": {
+      "en": "Educational aspirations",
+      "zh": "教育愿望"
+    },
+    "charls:topic": {
+      "en": "Highest educational level",
+      "zh": "最高学历"
+    },
+    "clhls:topic": {
+      "en": "Schooling in later-life research",
+      "zh": "老年群体受教育年数"
+    },
+    "mcs:topic": {
+      "en": "Happiness with schoolwork",
+      "zh": "对学校功课的满意感"
+    },
+    "nlsy97:topic": {
+      "en": "Highest grade completed",
+      "zh": "已完成最高年级"
+    },
+    "ipeds:topic": {
+      "en": "Attendance status and study level",
+      "zh": "修读方式与学习层次"
+    },
+    "ccd:topic": {
+      "en": "School enrolment",
+      "zh": "学校在校人数"
+    },
+    "dfe-spc:topic": {
+      "en": "Free school meal eligibility",
+      "zh": "免费校餐资格"
+    },
+    "stars:topic": {
+      "en": "Mathematics section score",
+      "zh": "数学分项得分"
+    },
+    "egrs-ii:topic": {
+      "en": "English oral reading fluency",
+      "zh": "英语朗读流利度"
+    },
+    "sihr:topic": {
+      "en": "Highest grade completed",
+      "zh": "已完成最高年级"
+    },
+    "oulad:topic": {
+      "en": "Daily resource interactions",
+      "zh": "每日资源互动次数"
+    },
+    "ednet:topic": {
+      "en": "Response time",
+      "zh": "作答时长"
+    },
+    "assistments:topic": {
+      "en": "First-attempt success",
+      "zh": "首次作答正确性"
+    },
+    "epm:topic": {
+      "en": "Exercise sequence",
+      "zh": "任务序列"
+    },
+    "wdi:topic": {
+      "en": "Gross secondary enrolment ratio",
+      "zh": "中等教育毛入学率"
+    },
+    "uis:topic": {
+      "en": "Completion rate",
+      "zh": "学段完成率"
+    },
+    "hdro:topic": {
+      "en": "Mean years of schooling",
+      "zh": "平均受教育年数"
+    }
+  },
+  "variables": {
+    "timss:example:source:example": {
+      "file": "timss:example:source",
+      "construct": "timss:topic",
+      "name": "ASMIBM01–05",
+      "kind": "family",
+      "locator": {
+        "en": "User guide, search ASMIBM01",
+        "zh": "用户指南检索 ASMIBM01"
+      },
+      "references": [
+        "timss:example"
+      ]
+    },
+    "pirls:example:source:example": {
+      "file": "pirls:example:source",
+      "construct": "pirls:topic",
+      "name": "ASRREA01–05",
+      "kind": "family",
+      "locator": {
+        "en": "IDB Analyzer manual, overall reading PV set",
+        "zh": "IDB Analyzer 手册的整体阅读合理值组"
+      },
+      "references": [
+        "pirls:example"
+      ]
+    },
+    "iccs:example:source:example": {
+      "file": "iccs:example:source",
+      "construct": "iccs:topic",
+      "name": "PV1CIV–PV5CIV",
+      "kind": "family",
+      "locator": {
+        "en": "International database guide, search PV1CIV",
+        "zh": "国际数据库指南检索 PV1CIV"
+      },
+      "references": [
+        "iccs:example"
+      ]
+    },
+    "icils:example:source:example": {
+      "file": "icils:example:source",
+      "construct": "icils:topic",
+      "name": "PV1CIL–PV5CIL",
+      "kind": "family",
+      "locator": {
+        "en": "User guide, achievement test scores",
+        "zh": "用户指南的成绩变量章节"
+      },
+      "references": [
+        "icils:example"
+      ]
+    },
+    "piaac:example:source:example": {
+      "file": "piaac:example:source",
+      "construct": "piaac:topic",
+      "name": "PVLIT1–PVLIT10",
+      "kind": "family",
+      "locator": {
+        "en": "Data analysis manual, search PVLIT1",
+        "zh": "分析手册检索 PVLIT1"
+      },
+      "references": [
+        "piaac:example"
+      ]
+    },
+    "talis:example:source:example": {
+      "file": "talis:example:source",
+      "construct": "talis:topic",
+      "name": "T3JOBSA",
+      "kind": "index",
+      "locator": {
+        "en": "Technical report, composite T3JOBSA",
+        "zh": "技术报告检索综合指数 T3JOBSA"
+      },
+      "references": [
+        "talis:example"
+      ]
+    },
+    "sses:example:source:example": {
+      "file": "sses:example:source",
+      "construct": "sses:topic",
+      "name": "Persistence",
+      "kind": "construct",
+      "locator": {
+        "en": "Task performance domain, see student codebook",
+        "zh": "任务表现维度，详见学生代码本"
+      },
+      "references": [
+        "sses:example"
+      ]
+    },
+    "hbsc:example:source:example": {
+      "file": "hbsc:example:source",
+      "construct": "hbsc:topic",
+      "name": "Schoolwork pressure",
+      "kind": "measure",
+      "locator": {
+        "en": "Data browser, Schoolwork pressure",
+        "zh": "数据浏览器课业压力页"
+      },
+      "references": [
+        "hbsc:example"
+      ]
+    },
+    "gshs:example:source:example": {
+      "file": "gshs:example:source",
+      "construct": "gshs:topic",
+      "name": "Q21",
+      "kind": "item",
+      "locator": {
+        "en": "IDN2015_Public_Use_Java, Q21 response options",
+        "zh": "爪哇公开文件 Q21 选项"
+      },
+      "references": [
+        "gshs:example"
+      ]
+    },
+    "cgss:example:source:example": {
+      "file": "cgss:example:source",
+      "construct": "cgss:topic",
+      "name": "A7a",
+      "kind": "item",
+      "locator": {
+        "en": "CGSS 2015 questionnaire in the EASS codebook, A7a and A7b",
+        "zh": "EASS 代码本所附 CGSS 2015 居民问卷 A7a、A7b"
+      },
+      "references": [
+        "cgss:example"
+      ]
+    },
+    "cfps:example:source:example": {
+      "file": "cfps:example:source",
+      "construct": "cfps:topic",
+      "name": "CFPS2022EDUY",
+      "kind": "field",
+      "locator": {
+        "en": "Individual file, section 3.2.4 of the 2022 guide. Derived years completed.",
+        "zh": "个人库，2022 年技术报告第 3.2.4 节，已完成年限综合变量。"
+      },
+      "references": [
+        "cfps:example"
+      ]
+    },
+    "ceps:example:source:example": {
+      "file": "ceps:example:source",
+      "construct": "ceps:topic",
+      "name": "C22",
+      "kind": "item",
+      "locator": {
+        "en": "Grade 9 student form, section C, item 22",
+        "zh": "九年级学生问卷 C 部分第 22 题"
+      },
+      "references": [
+        "ceps:example"
+      ]
+    },
+    "charls:example:source:example": {
+      "file": "charls:example:source",
+      "construct": "charls:topic",
+      "name": "BD001",
+      "kind": "item",
+      "locator": {
+        "en": "Household questionnaire, demographic background, BD001",
+        "zh": "家户问卷，基本信息 BD001"
+      },
+      "references": [
+        "charls:example"
+      ]
+    },
+    "clhls:example:source:example": {
+      "file": "clhls:example:source",
+      "construct": "clhls:topic",
+      "name": "Years of schooling",
+      "kind": "construct",
+      "locator": {
+        "en": "2008 baseline in the paper, Methods, Education. Raw longitudinal variable name unconfirmed.",
+        "zh": "论文方法部分 Education 小节，2008 年分析基线。纵向文件原始列名待核。"
+      },
+      "references": [
+        "clhls:example"
+      ]
+    },
+    "mcs:example:source:example": {
+      "file": "mcs:example:source",
+      "construct": "mcs:topic",
+      "name": "SCWK",
+      "kind": "item",
+      "locator": {
+        "en": "Young Person Questionnaire, SCWK",
+        "zh": "青少年问卷 SCWK"
+      },
+      "references": [
+        "mcs:example"
+      ]
+    },
+    "nlsy97:example:source:example": {
+      "file": "nlsy97:example:source",
+      "construct": "nlsy97:topic",
+      "name": "CVC_HGC_EVER",
+      "kind": "field",
+      "locator": {
+        "en": "Appendix 1, education variable creation",
+        "zh": "教育变量构建附录一"
+      },
+      "references": [
+        "nlsy97:example"
+      ]
+    },
+    "ipeds:example:source:example": {
+      "file": "ipeds:example:source",
+      "construct": "ipeds:topic",
+      "name": "EFALEVEL",
+      "kind": "field",
+      "locator": {
+        "en": "Fall enrolment table, record key UNITID × EFALEVEL",
+        "zh": "秋季在校生表，记录键 UNITID × EFALEVEL"
+      },
+      "references": [
+        "ipeds:example"
+      ]
+    },
+    "ccd:example:source:example": {
+      "file": "ccd:example:source",
+      "construct": "ccd:topic",
+      "name": "Student membership",
+      "kind": "measure",
+      "locator": {
+        "en": "IES v1a, student membership by grade, race/ethnicity and sex",
+        "zh": "IES 第 1a 版按年级、族群及性别分列的在籍人数"
+      },
+      "references": [
+        "ccd:example"
+      ]
+    },
+    "dfe-spc:example:source:example": {
+      "file": "dfe-spc:example:source",
+      "construct": "dfe-spc:topic",
+      "name": "FSM eligibility by region",
+      "kind": "measure",
+      "locator": {
+        "en": "Regional FSM eligibility table, select 2023/24",
+        "zh": "地区免费校餐资格表，筛选 2023/24"
+      },
+      "references": [
+        "dfe-spc:example"
+      ]
+    },
+    "stars:example:source:example": {
+      "file": "stars:example:source",
+      "construct": "stars:topic",
+      "name": "maths_h_score",
+      "kind": "field",
+      "locator": {
+        "en": "student_data.dta, section H",
+        "zh": "student_data.dta 的 H 部分"
+      },
+      "references": [
+        "stars:example"
+      ]
+    },
+    "egrs-ii:example:source:example": {
+      "file": "egrs-ii:example:source",
+      "construct": "egrs-ii:topic",
+      "name": "English oral reading fluency",
+      "kind": "construct",
+      "locator": {
+        "en": "Survey instrument, learner assessment",
+        "zh": "测量工具，学生评估部分"
+      },
+      "references": [
+        "egrs-ii:example"
+      ]
+    },
+    "sihr:example:source:example": {
+      "file": "sihr:example:source",
+      "construct": "sihr:topic",
+      "name": "s7q07a",
+      "kind": "field",
+      "locator": {
+        "en": "SIHR4_PII_S7A_public.dta, Section 7A",
+        "zh": "SIHR4_PII_S7A_public.dta 第 7A 节"
+      },
+      "references": [
+        "sihr:example"
+      ]
+    },
+    "oulad:example:source:example": {
+      "file": "oulad:example:source",
+      "construct": "oulad:topic",
+      "name": "sum_click",
+      "kind": "field",
+      "locator": {
+        "en": "studentVle.csv, Data Records",
+        "zh": "论文 Data Records 的 studentVle.csv"
+      },
+      "references": [
+        "oulad:example"
+      ]
+    },
+    "ednet:example:source:example": {
+      "file": "ednet:example:source",
+      "construct": "ednet:topic",
+      "name": "elapsed_time",
+      "kind": "field",
+      "locator": {
+        "en": "KT1 column definitions, milliseconds",
+        "zh": "KT1 字段说明，毫秒"
+      },
+      "references": [
+        "ednet:example"
+      ]
+    },
+    "assistments:example:source:example": {
+      "file": "assistments:example:source",
+      "construct": "assistments:topic",
+      "name": "correct",
+      "kind": "field",
+      "locator": {
+        "en": "Data description, correct",
+        "zh": "数据说明的 correct 字段"
+      },
+      "references": [
+        "assistments:example"
+      ]
+    },
+    "epm:example:source:example": {
+      "file": "epm:example:source",
+      "construct": "epm:topic",
+      "name": "exercise",
+      "kind": "field",
+      "locator": {
+        "en": "Processes, exercises_info.txt and features_info.txt",
+        "zh": "Processes 文件夹及练习和特征说明"
+      },
+      "references": [
+        "epm:example"
+      ]
+    },
+    "wdi:example:source:example": {
+      "file": "wdi:example:source",
+      "construct": "wdi:topic",
+      "name": "SE.SEC.ENRR",
+      "kind": "measure",
+      "locator": {
+        "en": "DataBank metadata, SE.SEC.ENRR",
+        "zh": "DataBank 元数据 SE.SEC.ENRR"
+      },
+      "references": [
+        "wdi:example"
+      ]
+    },
+    "uis:example:source:example": {
+      "file": "uis:example:source",
+      "construct": "uis:topic",
+      "name": "SDG 4.1.2",
+      "kind": "measure",
+      "locator": {
+        "en": "Education browser, indicator 4.1.2 and level",
+        "zh": "教育浏览器筛选 4.1.2 及学段"
+      },
+      "references": [
+        "uis:example"
+      ]
+    },
+    "hdro:example:source:example": {
+      "file": "hdro:example:source",
+      "construct": "hdro:topic",
+      "name": "Mean years of schooling",
+      "kind": "measure",
+      "locator": {
+        "en": "All composite indices and components, HDI education dimension",
+        "zh": "综合指数及组成指标表，HDI 教育维度"
+      },
+      "references": [
+        "hdro:example"
+      ]
+    },
+    "pisa:2000:student:ST03Q01": {
+      "file": "pisa:2000:student",
+      "name": "ST03Q01",
+      "construct": "gender",
+      "kind": "item",
+      "questions": {
+        "q": "Q3"
+      },
+      "codebook": "1",
+      "values": "sex",
+      "special": "old",
+      "references": [
+        "pisa:2000:b",
+        "pisa:2000:q",
+        "pisa:2000:syntax"
+      ]
+    },
+    "pisa:2000:student:ST37Q01": {
+      "file": "pisa:2000:student",
+      "name": "ST37Q01",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "Q37"
+      },
+      "codebook": "26",
+      "values": "books00",
+      "special": "old2",
+      "references": [
+        "pisa:2000:b",
+        "pisa:2000:q",
+        "pisa:2000:syntax"
+      ]
+    },
+    "pisa:2000:student:ST31Q03": {
+      "file": "pisa:2000:student",
+      "name": "ST31Q03",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "q": "Q31c"
+      },
+      "codebook": "20",
+      "values": "agreement00",
+      "special": "old",
+      "references": [
+        "pisa:2000:b",
+        "pisa:2000:q",
+        "pisa:2000:syntax"
+      ]
+    },
+    "pisa:2000:student:BELONG": {
+      "file": "pisa:2000:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "46",
+      "values": "scale",
+      "special": "na",
+      "references": [
+        "pisa:2000:b",
+        "pisa:2000:syntax"
+      ]
+    },
+    "pisa:2003:student:ST03Q01": {
+      "file": "pisa:2003:student",
+      "name": "ST03Q01",
+      "construct": "gender",
+      "kind": "item",
+      "questions": {
+        "q": "Q3 p3"
+      },
+      "codebook": "2–3",
+      "values": "sex",
+      "special": "raw",
+      "references": [
+        "pisa:2003:b",
+        "pisa:2003:q",
+        "pisa:2003:syntax"
+      ]
+    },
+    "pisa:2003:student:ST19Q01": {
+      "file": "pisa:2003:student",
+      "name": "ST19Q01",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "Q19 p12"
+      },
+      "codebook": "8",
+      "values": "books03",
+      "special": "raw",
+      "references": [
+        "pisa:2003:b",
+        "pisa:2003:q",
+        "pisa:2003:syntax"
+      ]
+    },
+    "pisa:2003:student:ST27Q03": {
+      "file": "pisa:2003:student",
+      "name": "ST27Q03",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "q": "Q27c p16"
+      },
+      "codebook": "12",
+      "values": "agreement",
+      "special": "raw",
+      "references": [
+        "pisa:2003:b",
+        "pisa:2003:q",
+        "pisa:2003:syntax"
+      ]
+    },
+    "pisa:2003:student:BELONG": {
+      "file": "pisa:2003:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "53",
+      "values": "scale",
+      "special": "miss",
+      "references": [
+        "pisa:2003:b",
+        "pisa:2003:syntax"
+      ]
+    },
+    "pisa:2006:student:ST04Q01": {
+      "file": "pisa:2006:student",
+      "name": "ST04Q01",
+      "construct": "gender",
+      "kind": "item",
+      "questions": {
+        "q": "Q4 p3"
+      },
+      "codebook": "4",
+      "values": "sex",
+      "special": "reserved",
+      "references": [
+        "pisa:2006:b",
+        "pisa:2006:q",
+        "pisa:2006:syntax"
+      ]
+    },
+    "pisa:2006:student:ST15Q01": {
+      "file": "pisa:2006:student",
+      "name": "ST15Q01",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "Q15 p10"
+      },
+      "codebook": "28",
+      "values": "books03",
+      "special": "raw",
+      "references": [
+        "pisa:2006:b",
+        "pisa:2006:q",
+        "pisa:2006:syntax"
+      ]
+    },
+    "pisa:2009:student:ST04Q01": {
+      "file": "pisa:2009:student",
+      "name": "ST04Q01",
+      "construct": "gender",
+      "kind": "item",
+      "questions": {
+        "q": "Q4 p3"
+      },
+      "codebook": "9",
+      "values": "sex",
+      "special": "raw",
+      "references": [
+        "pisa:2009:b",
+        "pisa:2009:q",
+        "pisa:2009:syntax"
+      ]
+    },
+    "pisa:2009:student:ST22Q01": {
+      "file": "pisa:2009:student",
+      "name": "ST22Q01",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "Q22 p12"
+      },
+      "codebook": "76",
+      "values": "books03",
+      "special": "raw",
+      "references": [
+        "pisa:2009:b",
+        "pisa:2009:q",
+        "pisa:2009:syntax"
+      ]
+    },
+    "pisa:2012:student:ST04Q01": {
+      "file": "pisa:2012:student",
+      "name": "ST04Q01",
+      "construct": "gender",
+      "kind": "item",
+      "questions": {
+        "q": "Q4 p5",
+        "B": "Q4 p5",
+        "C": "Q4 p5",
+        "UH": "Q4 p5"
+      },
+      "codebook": "64",
+      "values": "sex",
+      "special": "raw",
+      "references": [
+        "pisa:2012:b",
+        "pisa:2012:q",
+        "pisa:2012:B",
+        "pisa:2012:C",
+        "pisa:2012:UH",
+        "pisa:2012:syntax"
+      ]
+    },
+    "pisa:2012:student:ST28Q01": {
+      "file": "pisa:2012:student",
+      "name": "ST28Q01",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "Q27 p17",
+        "B": "Q27 p18",
+        "C": "Q27 p17",
+        "UH": "Q27 p18"
+      },
+      "codebook": "95",
+      "values": "books03",
+      "special": "raw",
+      "references": [
+        "pisa:2012:b",
+        "pisa:2012:q",
+        "pisa:2012:B",
+        "pisa:2012:C",
+        "pisa:2012:UH",
+        "pisa:2012:syntax"
+      ]
+    },
+    "pisa:2012:student:ST87Q03": {
+      "file": "pisa:2012:student",
+      "name": "ST87Q03",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "B": "Q37c p29",
+        "C": "Q51c p41"
+      },
+      "codebook": "147",
+      "values": "agreement",
+      "special": "raw",
+      "references": [
+        "pisa:2012:b",
+        "pisa:2012:B",
+        "pisa:2012:C",
+        "pisa:2012:syntax"
+      ]
+    },
+    "pisa:2012:student:BELONG": {
+      "file": "pisa:2012:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "216",
+      "values": "scale",
+      "special": "idx12",
+      "references": [
+        "pisa:2012:b",
+        "pisa:2012:syntax"
+      ]
+    },
+    "pisa:2015:student:ST004D01T": {
+      "file": "pisa:2015:student",
+      "name": "ST004D01T",
+      "construct": "gender",
+      "kind": "standardised",
+      "questions": {
+        "q": "ST004Q01TA p7"
+      },
+      "codebook": "1837",
+      "values": "sex",
+      "special": "unspecified",
+      "references": [
+        "pisa:2015:b",
+        "pisa:2015:q"
+      ]
+    },
+    "pisa:2015:student:ST013Q01TA": {
+      "file": "pisa:2015:student",
+      "name": "ST013Q01TA",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "ST013Q01TA p14"
+      },
+      "codebook": "2513",
+      "values": "books03",
+      "special": "wide",
+      "references": [
+        "pisa:2015:b",
+        "pisa:2015:q"
+      ]
+    },
+    "pisa:2015:student:ST034Q03TA": {
+      "file": "pisa:2015:student",
+      "name": "ST034Q03TA",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "q": "ST034Q03TA p33"
+      },
+      "codebook": "2922",
+      "values": "agreement",
+      "special": "raw",
+      "references": [
+        "pisa:2015:b",
+        "pisa:2015:q"
+      ]
+    },
+    "pisa:2015:student:BELONG": {
+      "file": "pisa:2015:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "8091",
+      "values": "scale",
+      "special": "unspecified",
+      "references": [
+        "pisa:2015:b"
+      ]
+    },
+    "pisa:2018:student:ST004D01T": {
+      "file": "pisa:2018:student",
+      "name": "ST004D01T",
+      "construct": "gender",
+      "kind": "standardised",
+      "questions": {
+        "q": "ST004Q01TA p6"
+      },
+      "codebook": "2152",
+      "values": "sex",
+      "special": "skip",
+      "references": [
+        "pisa:2018:b",
+        "pisa:2018:q"
+      ]
+    },
+    "pisa:2018:student:ST013Q01TA": {
+      "file": "pisa:2018:student",
+      "name": "ST013Q01TA",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "ST013Q01TA p13"
+      },
+      "codebook": "2878",
+      "values": "books03",
+      "special": "skip2",
+      "references": [
+        "pisa:2018:b",
+        "pisa:2018:q"
+      ]
+    },
+    "pisa:2018:student:ST034Q03TA": {
+      "file": "pisa:2018:student",
+      "name": "ST034Q03TA",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "q": "ST034Q03TA p58"
+      },
+      "codebook": "4396",
+      "values": "agreement",
+      "special": "skip",
+      "references": [
+        "pisa:2018:b",
+        "pisa:2018:q"
+      ]
+    },
+    "pisa:2018:student:BELONG": {
+      "file": "pisa:2018:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "14225",
+      "values": "scale",
+      "special": "skip7",
+      "references": [
+        "pisa:2018:b"
+      ]
+    },
+    "pisa:2022:student:ST004D01T": {
+      "file": "pisa:2022:student",
+      "name": "ST004D01T",
+      "construct": "gender",
+      "kind": "standardised",
+      "questions": {
+        "q": "ST004Q01TA p4"
+      },
+      "codebook": "2208",
+      "values": "sex",
+      "special": "skip2",
+      "references": [
+        "pisa:2022:b",
+        "pisa:2022:q"
+      ]
+    },
+    "pisa:2022:student:ST255Q01JA": {
+      "file": "pisa:2022:student",
+      "name": "ST255Q01JA",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "ST255Q01JA p10"
+      },
+      "codebook": "3028",
+      "values": "books22",
+      "special": "skip2",
+      "references": [
+        "pisa:2022:b",
+        "pisa:2022:q"
+      ]
+    },
+    "pisa:2022:student:ST034Q03TA": {
+      "file": "pisa:2022:student",
+      "name": "ST034Q03TA",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "q": "ST034Q03TA p32"
+      },
+      "codebook": "3652",
+      "values": "agreement",
+      "special": "skip2",
+      "references": [
+        "pisa:2022:b",
+        "pisa:2022:q"
+      ]
+    },
+    "pisa:2022:student:BELONG": {
+      "file": "pisa:2022:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "16385",
+      "values": "scale",
+      "special": "skip7",
+      "references": [
+        "pisa:2022:b"
+      ]
+    },
+    "pisa:2025:student:ST004D01T": {
+      "file": "pisa:2025:student",
+      "name": "ST004D01T",
+      "construct": "gender",
+      "kind": "sampling",
+      "questions": {
+        "q": "ST430Q01DA p6"
+      },
+      "codebook": "2012",
+      "values": "sex",
+      "special": "all2",
+      "references": [
+        "pisa:2025:b",
+        "pisa:2025:q"
+      ]
+    },
+    "pisa:2025:student:MALE": {
+      "file": "pisa:2025:student",
+      "name": "MALE",
+      "construct": "gender",
+      "kind": "sampling",
+      "questions": {},
+      "codebook": "2020",
+      "values": "male",
+      "special": "all2",
+      "references": [
+        "pisa:2025:b"
+      ]
+    },
+    "pisa:2025:student:ST255Q01JA": {
+      "file": "pisa:2025:student",
+      "name": "ST255Q01JA",
+      "construct": "books",
+      "kind": "item",
+      "questions": {
+        "q": "ST255Q01JA p12"
+      },
+      "codebook": "2846",
+      "values": "books22",
+      "special": "all2",
+      "references": [
+        "pisa:2025:b",
+        "pisa:2025:q"
+      ]
+    },
+    "pisa:2025:student:ST034Q03TA": {
+      "file": "pisa:2025:student",
+      "name": "ST034Q03TA",
+      "construct": "belonging",
+      "kind": "item",
+      "questions": {
+        "q": "ST034Q03TA p30"
+      },
+      "codebook": "3342",
+      "values": "agreement",
+      "special": "all",
+      "references": [
+        "pisa:2025:b",
+        "pisa:2025:q"
+      ]
+    },
+    "pisa:2025:student:BELONG": {
+      "file": "pisa:2025:student",
+      "name": "BELONG",
+      "construct": "belonging",
+      "kind": "index",
+      "questions": {},
+      "codebook": "8324",
+      "values": "scale",
+      "special": "all2",
+      "references": [
+        "pisa:2025:b"
+      ]
+    }
+  },
+  "references": {
+    "doi:10.3389/fpsyg.2026.1875261": {
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1875261/abstract",
+      "role": "wave",
+      "scope": {
+        "en": "PISA 2022, belonging and mathematics anxiety.",
+        "zh": "使用 2022 轮次分析归属感与数学焦虑。"
+      }
+    },
+    "doi:10.1007/s11858-026-01773-9": {
+      "url": "https://link.springer.com/article/10.1007/s11858-026-01773-9",
+      "role": "other",
+      "scope": {
+        "en": "TIMSS 2023 Grade 8 in five systems. This entry selects Grade 4.",
+        "zh": "论文为五地八年级分析，本条目选取同轮四年级。"
+      }
+    },
+    "timss:example": {
+      "url": "https://www.iea.nl/sites/default/files/2025-02/T23_UG-International-Database.pdf",
+      "role": "manual"
+    },
+    "doi:10.1186/s40536-024-00233-8": {
+      "url": "https://link.springer.com/article/10.1186/s40536-024-00233-8",
+      "role": "wave",
+      "scope": {
+        "en": "PIRLS 2021, Flemish sample only.",
+        "zh": "使用 2021 年弗拉芒地区样本。"
+      }
+    },
+    "pirls:example": {
+      "url": "https://www.iea.nl/sites/default/files/2025-01/Manual-for-the-IDB-Analyzer-%28Version%205%200%29.pdf",
+      "role": "manual"
+    },
+    "doi:10.21676/23897856.6850": {
+      "url": "https://revistas.unimagdalena.edu.co/index.php/praxis/en/article/view/6850",
+      "role": "wave",
+      "scope": {
+        "en": "Colombia, ICCS 2022 civic knowledge and tolerance.",
+        "zh": "哥伦比亚 2022 年公民知识与政治宽容研究。"
+      }
+    },
+    "iccs:example": {
+      "url": "https://www.iea.nl/sites/default/files/2024-02/ICCS2022_UG_Chapters_Final.pdf",
+      "role": "manual"
+    },
+    "doi:10.1007/s10758-025-09935-6": {
+      "url": "https://uam.scimarina.org/en/ipublic/item/10674415",
+      "role": "wave",
+      "scope": {
+        "en": "ICILS 2023 in Spain.",
+        "zh": "使用西班牙 2023 年数据。"
+      }
+    },
+    "icils:example": {
+      "url": "https://www.iea.nl/sites/default/files/2025-02/ICILS_2023_User_Guide.pdf",
+      "role": "manual"
+    },
+    "doi:10.1186/s40536-026-00334-6": {
+      "url": "https://link.springer.com/article/10.1186/s40536-026-00334-6",
+      "role": "wave",
+      "scope": {
+        "en": "Compares literacy by language across two cycles, including 2022–23.",
+        "zh": "比较两轮不同语言群体读写表现，含 2022–23 周期。"
+      }
+    },
+    "piaac:example": {
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/03/survey-of-adult-skills-2023-data-analysis-manual_07d531f6/25a87a9d-en.pdf",
+      "role": "manual"
+    },
+    "doi:10.1007/s40299-024-00846-1": {
+      "url": "https://link.springer.com/article/10.1007/s40299-024-00846-1",
+      "role": "wave",
+      "scope": {
+        "en": "TALIS 2018 teachers in Türkiye. Check the exact satisfaction scale.",
+        "zh": "使用土耳其 2018 年教师样本，具体满意度量表需另核。"
+      }
+    },
+    "talis:example": {
+      "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/talis/talis2018supportmaterials/TALIS_2018_Technical_Report.pdf",
+      "role": "manual"
+    },
+    "doi:10.1007/s11482-026-10567-w": {
+      "url": "https://link.springer.com/article/10.1007/s11482-026-10567-w",
+      "role": "wave",
+      "scope": {
+        "en": "SSES 2023 school climate and well-being. It does not validate the persistence field.",
+        "zh": "使用 2023 年数据研究学校关系与幸福感，不能据此确认坚持性字段。"
+      }
+    },
+    "sses:example": {
+      "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/survey-on-social-and-emotional-skills/site-note-r2-2d-report/Site%20note%20China2%202024.pdf",
+      "role": "descriptor"
+    },
+    "doi:10.1111/ijpo.70067": {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ijpo.70067",
+      "role": "wave",
+      "scope": {
+        "en": "Swedish HBSC samples include 2021/22. The paper uses survey data beyond the browser summaries.",
+        "zh": "瑞典多轮调查含 2021/22，论文用到的调查资料超出浏览器汇总表。"
+      }
+    },
+    "hbsc:example": {
+      "url": "https://data-browser.hbsc.org/measure/schoolwork-pressure/",
+      "role": "metadata"
+    },
+    "doi:10.1515/ijamh-2019-0064": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31393832/",
+      "role": "wave",
+      "scope": {
+        "en": "Indonesia 2015 survey. National analysis, not a Java-only estimate.",
+        "zh": "使用印尼 2015 年调查，论文为全国样本，条目为爪哇分文件。"
+      }
+    },
+    "gshs:example": {
+      "url": "https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/variable/F3/V165?name=Q21",
+      "role": "dictionary"
+    },
+    "doi:10.1186/s40711-025-00243-1": {
+      "url": "https://link.springer.com/article/10.1186/s40711-025-00243-1",
+      "role": "wave",
+      "scope": {
+        "en": "Seven CGSS waves including 2015. Check harmonisation across waves.",
+        "zh": "跨七轮 CGSS，包含 2015 年，跨期教育变量需要统一口径。"
+      }
+    },
+    "cgss:example": {
+      "url": "https://jgss.daishodai.ac.jp/research/codebook/EASS2015WorkLifeModuleCodebook.pdf#page=267",
+      "role": "itemform"
+    },
+    "doi:10.3390/bs16060860": {
+      "url": "https://www.mdpi.com/2076-328X/16/6/860",
+      "role": "wave",
+      "scope": {
+        "en": "Section 3.2.5 uses cfps2022eduy as a covariate. The analysis is cross-sectional within the 2022 wave.",
+        "zh": "第 3.2.5 节以 cfps2022eduy 为控制变量。研究仅对 2022 年单轮数据作横截面分析。"
+      }
+    },
+    "cfps:example": {
+      "url": "https://www.isss.pku.edu.cn/cfps/docs/20241102182535367192.pdf",
+      "role": "manual"
+    },
+    "doi:10.1007/s11113-024-09863-w": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40123763/",
+      "role": "wave",
+      "scope": {
+        "en": "CEPS baseline educational expectations of parents and children. Check grade-specific forms.",
+        "zh": "使用基线亲子教育期望资料，需区分年级问卷。"
+      }
+    },
+    "ceps:example": {
+      "url": "https://ceps.ruc.edu.cn/__local/E/3E/53/A79731C8960FF6CBE305DFCD9E4_AFFB258D_774B3.pdf?e=.pdf",
+      "role": "itemform"
+    },
+    "doi:10.1093/ije/dys203": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23243115/",
+      "role": "design",
+      "scope": {
+        "en": "Cohort profile describes the 2011–12 baseline.",
+        "zh": "队列方法论文介绍 2011–12 年基线。"
+      }
+    },
+    "charls:example": {
+      "url": "https://charls.pku.edu.cn/wenjian/jixianjiahuwenjuan.pdf",
+      "role": "itemform"
+    },
+    "doi:10.1186/s12877-018-0785-4": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5896027/",
+      "role": "wave",
+      "scope": {
+        "en": "Education and later-life functioning, including the 2008 survey.",
+        "zh": "老年教育与功能状况分析，包含 2008 年调查。"
+      }
+    },
+    "clhls:example": {
+      "url": "https://link.springer.com/article/10.1186/s12877-018-0785-4",
+      "role": "secondary"
+    },
+    "doi:10.1016/j.eclinm.2018.12.005": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537508/",
+      "role": "wave",
+      "scope": {
+        "en": "Age 14 sweep, social media and mental health. SCWK is a separate example.",
+        "zh": "使用 14 岁轮次讨论社交媒体与心理健康，SCWK 为另选题项。"
+      }
+    },
+    "mcs:example": {
+      "url": "https://cls.ucl.ac.uk/wp-content/uploads/2017/12/MCS6-Young-Person-Questionnaire.pdf",
+      "role": "itemform"
+    },
+    "doi:10.1353/dem.0.0078": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2831357/",
+      "role": "other",
+      "scope": {
+        "en": "Uses the 1997–2003 period, not the full 20-round release.",
+        "zh": "使用 1997–2003 年资料，未覆盖全部二十轮。"
+      }
+    },
+    "nlsy97:example": {
+      "url": "https://www.nlsinfo.org/content/cohorts/nlsy97/other-documentation/codebook-supplement/appendix-1-education-variable",
+      "role": "manual"
+    },
+    "doi:10.1057/s41307-024-00381-0": {
+      "url": "https://link.springer.com/article/10.1057/s41307-024-00381-0",
+      "role": "other",
+      "scope": {
+        "en": "Uses 2018/19 IPEDS. The selected table is Fall 2023.",
+        "zh": "论文使用 2018/19 年资料，条目为 2023 年秋季表。"
+      }
+    },
+    "ipeds:example": {
+      "url": "https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023",
+      "role": "metadata"
+    },
+    "doi:10.1038/s41598-024-71578-x": {
+      "url": "https://www.nature.com/articles/s41598-024-71578-x",
+      "role": "other",
+      "scope": {
+        "en": "The paper uses 2021/22 CCD, one year before the selected release.",
+        "zh": "论文使用 2021/22 学年，早于本条目一年。"
+      }
+    },
+    "ccd:example": {
+      "url": "https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151",
+      "role": "metadata"
+    },
+    "doi:10.23889/ijpds.v4i1.1101": {
+      "url": "https://ijpds.org/index.php/ijpds/article/view/1101",
+      "role": "related",
+      "scope": {
+        "en": "Describes the underlying school census in the National Pupil Database. The selected regional table is a different product.",
+        "zh": "介绍国家学生数据库中的学校普查，条目为另一种地区汇总产品。"
+      }
+    },
+    "dfe-spc:example": {
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore",
+      "role": "metadata"
+    },
+    "doi:10.1080/19439342.2021.2024589": {
+      "url": "https://poverty-action.org/sites/default/files/2024-07/Facilitating%20real-time%20cost%20collection%20and%20evaluating%20cost-effectiveness%20in%20a%20multi-armed%20study%20with%20government%20partners%20in%20Ghana%20%281%29.pdf",
+      "role": "design",
+      "scope": {
+        "en": "Cost analysis of STARS in Ghana. This does not identify the section H outcome.",
+        "zh": "加纳 STARS 成本研究，未用作 H 部分得分的字段依据。"
+      }
+    },
+    "stars:example": {
+      "url": "https://microdata.worldbank.org/catalog/5943/variable/F6/V1850?name=maths_h_score",
+      "role": "dictionary"
+    },
+    "doi:10.1016/j.jdeveco.2021.102815": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304387821001668",
+      "role": "wave",
+      "scope": {
+        "en": "South African coaching experiment through Grade 3 in 2019.",
+        "zh": "南非教师指导试验，追踪至 2019 年三年级。"
+      }
+    },
+    "egrs-ii:example": {
+      "url": "https://microdata.worldbank.org/catalog/3863",
+      "role": "descriptor"
+    },
+    "doi:10.1016/j.jdeveco.2019.04.004": {
+      "url": "https://hsrc.himmelfarb.gwu.edu/sphhs_global_facpubs/355/",
+      "role": "design",
+      "scope": {
+        "en": "Follow-up of the Malawi cash-transfer experiment. No claim of the same file revision.",
+        "zh": "马拉维现金转移试验后续研究，未确认文件修订号一致。"
+      }
+    },
+    "sihr:example": {
+      "url": "https://microdata.worldbank.org/catalog/3778/variable/F18/V634?name=s7q07a",
+      "role": "dictionary"
+    },
+    "doi:10.1038/sdata.2017.171": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5704676/",
+      "role": "design",
+      "scope": {
+        "en": "OULAD data descriptor and studentVle table documentation.",
+        "zh": "数据说明论文，含 studentVle 表结构。"
+      }
+    },
+    "oulad:example": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5704676/",
+      "role": "descriptor"
+    },
+    "doi:10.1007/978-3-030-52240-7_13": {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-52240-7_13",
+      "role": "design",
+      "scope": {
+        "en": "Conference paper describing EdNet. Check the KT1 subset separately.",
+        "zh": "介绍 EdNet 的会议论文，KT1 子集另查原项目。"
+      }
+    },
+    "ednet:example": {
+      "url": "https://github.com/riiid/ednet",
+      "role": "descriptor"
+    },
+    "doi:10.3389/fpsyg.2023.1150329": {
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1150329/full",
+      "role": "wave",
+      "scope": {
+        "en": "Explicitly uses the 2009/10 Skill Builder subset alongside other datasets.",
+        "zh": "明确使用 2009/10 年技能练习子集及其他数据。"
+      }
+    },
+    "assistments:example": {
+      "url": "https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data",
+      "role": "descriptor"
+    },
+    "doi:10.1007/978-3-319-24258-3_26": {
+      "url": "https://research.tue.nl/p/en/research-outputs/a-learning-analytics-approach-to-correlate-the-academic-achieveme",
+      "role": "related",
+      "scope": {
+        "en": "Conference paper on the Genoa simulator study. Identity with every UCI 346 file is unconfirmed.",
+        "zh": "热那亚模拟器研究会议论文，未确认与 UCI 346 所有文件完全一致。"
+      }
+    },
+    "epm:example": {
+      "url": "https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset",
+      "role": "descriptor"
+    },
+    "doi:10.1057/s41599-026-06967-w": {
+      "url": "https://www.nature.com/articles/s41599-026-06967-w",
+      "role": "series",
+      "scope": {
+        "en": "The secondary gross enrolment figure cites WDI. Export vintage may differ.",
+        "zh": "中学毛入学率图引用 WDI，导出批次可能不同。"
+      }
+    },
+    "wdi:example": {
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SE.SEC.ENRR",
+      "role": "metadata"
+    },
+    "doi:10.1111/rssc.12595": {
+      "url": "https://tcg.uis.unesco.org/wp-content/uploads/sites/4/2022/11/WG_HHS_3_Completion-rate-model-JRSS-C.pdf",
+      "role": "design",
+      "scope": {
+        "en": "Estimation method for SDG 4.1.2. It predates the current release.",
+        "zh": "介绍 4.1.2 的估计方法，早于当前发布版。"
+      }
+    },
+    "uis:example": {
+      "url": "https://www.uis.unesco.org/sites/default/files/medias/fichiers/2025/07/Metadata-4.1.2.pdf",
+      "role": "metadata"
+    },
+    "doi:10.1038/sdata.2019.38": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30860498/",
+      "role": "other",
+      "scope": {
+        "en": "Subnational database derived in part from earlier HDRO data. The 2025 release is newer.",
+        "zh": "使用早期 HDRO 资料构建次国家数据，早于 2025 年版本。"
+      }
+    },
+    "hdro:example": {
+      "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+      "role": "manual"
+    },
+    "pisa:2000:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2000-database.html"
+    },
+    "pisa:2000:syntax": {
+      "role": "syntax",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/sas-and-spss-control-files/PISA2000_SPSS_student_reading.txt",
+      "sha256": "59799097b5102efa2bcb1da8c3c68f5ffdc0f988f562f109e43737059dc34a35"
+    },
+    "pisa:2000:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/questionnaires/PISA2000_Student_Questionnaire.doc",
+      "sha256": "23d15a23c01e0e9096e964f3c8841a602234fbc1a06820f72448c623bfaa368b"
+    },
+    "pisa:2000:b": {
+      "role": "b",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2000-datasets/codebooks/PISA2000_Codebook_student_questionnaire.pdf",
+      "sha256": "012371c16912b05bc9e0c646cd45622d72081b72caa8cf4012084507962b15fd"
+    },
+    "pisa:2003:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2003-database.html"
+    },
+    "pisa:2003:syntax": {
+      "role": "syntax",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/sas-and-spss-control-files/PISA2003_SPSS_student.txt",
+      "sha256": "2e713b7558d9d83d27dc226f57ce219ecec6378e27b4532485036e3bec37a73a"
+    },
+    "pisa:2003:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/questionnaires/StQ_Questionnaire2003.pdf",
+      "sha256": "5e374bb9d3dce0b1541ed131310045f3499ab785f7062af656c74ee189a6565c"
+    },
+    "pisa:2003:b": {
+      "role": "b",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2003-datasets/codebooks/StQ_CodeBook_2003.pdf",
+      "sha256": "a079ce143b013741db42f08f81099f5960fc30193d80d04087323797dc6b1682"
+    },
+    "pisa:2006:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2006-database.html"
+    },
+    "pisa:2006:syntax": {
+      "role": "syntax",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/sas-and-spss-control-files/PISA2006_SPSS_student.txt",
+      "sha256": "5c45cf5b2cb391e292c9cca1a30554af2118cd396d048aea7f0cc926190fa060"
+    },
+    "pisa:2006:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/questionnaires/PISA06_Student_questionnaire.pdf",
+      "sha256": "24345ea45b8a5e0d444d988ddc2e3ad5be5119b98044d5beb56b585362d63fde"
+    },
+    "pisa:2006:b": {
+      "role": "b",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2006-datasets/codebooks/Codebook_Stu06_Dec07.pdf",
+      "sha256": "76805b6048fa5f397d4c815f056097ff7122e9728c6e2b2b17775562bbc95248"
+    },
+    "pisa:2009:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2009-database.html"
+    },
+    "pisa:2009:syntax": {
+      "role": "syntax",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/sas-and-spss-control-files/PISA2009_SPSS_student.txt",
+      "sha256": "d0860e20db8235089f8b36ae44e96e175cd9be5fa6739eb2abdb46460497412f"
+    },
+    "pisa:2009:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/questionnaires/PISA09_Student_questionnaire.pdf",
+      "sha256": "b95031ecf039c6201fcd28f26f72195b3acb9edb2c21093ee0eab5651100f1f6"
+    },
+    "pisa:2009:b": {
+      "role": "b",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2009-datasets/codebooks/Codebook_STQ09_DEC11.pdf",
+      "sha256": "e8a38f88478fde54f41b9d8e46b545b2357fd7ab9cc05a0a02908bb427feeb76"
+    },
+    "pisa:2012:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2012-database.html"
+    },
+    "pisa:2012:syntax": {
+      "role": "syntax",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/sas-and-spss-control-files/SPSS%20syntax%20to%20read%20in%20student%20questionnaire%20data%20file.txt",
+      "sha256": "50893d9daa291b24b67e2d9a940885ba10e541e8767e13206403d8ea453ec07f"
+    },
+    "pisa:2012:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20A%20PISA%202012.pdf",
+      "sha256": "bab5a7da12c4a6a2e60786bfd1c641b7a4d93595e5ed865a8ccee437b76d72f4"
+    },
+    "pisa:2012:b": {
+      "role": "b",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/codebooks/Codebook%20for%20student%20questionnaire%20data%20file.pdf",
+      "sha256": "6cf7382c80f07e4f2863666241ef1a4b6b0f0f31b11e913d4ba455abda26d383"
+    },
+    "pisa:2012:B": {
+      "role": "B",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20B%20PISA%202012.pdf",
+      "sha256": "f74f3ceb1d7e184ad9e2f620520cf725c95805de85cbdb6466b6a8628853a05c"
+    },
+    "pisa:2012:C": {
+      "role": "C",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20C%20PISA%202012.pdf",
+      "sha256": "bfd0ec45f716c2a8f9c8695901c15e8125abe7fb8e3dfa41e98fd4c4eadf41c5"
+    },
+    "pisa:2012:UH": {
+      "role": "UH",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/questionnaires/Student%20Questionnaire%20Form%20UH%20PISA%202012.pdf",
+      "sha256": "b5fe6a921af8dbe4292fe6806f3373ebd0f7c51a08d920f0c5ab5fcc0cc3cd40"
+    },
+    "pisa:2015:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2015-database.html"
+    },
+    "pisa:2015:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2015-datasets/questionnaires/Student%20questionnaire%20CBA%20main%20PISA%202015.pdf",
+      "sha256": "b6fed56c496149b927bc6af4c9cfcc01e4b537df50d117764dd78a8749feaaf4"
+    },
+    "pisa:2015:b": {
+      "role": "b",
+      "url": "https://webfs.oecd.org/pisa/Codebook_CMB.xlsx",
+      "sha256": "61e4f09363c87470390f60f64d90b37af5902f12722fbea0ca24178df8e14c2c"
+    },
+    "pisa:2018:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2018-database.html"
+    },
+    "pisa:2018:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2018-datasets/questionnaires/STUDENTS%20questionnaire%20PISA%202018%20main.pdf",
+      "sha256": "4ff743da24f814109433fe4701f544d599d605b8d02d4986e9b5e2529fd45298"
+    },
+    "pisa:2018:b": {
+      "role": "b",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2018-datasets/codebook-and-compendia/PISA2018_CODEBOOK.xlsx",
+      "sha256": "04b5cad246f48511d15894d0d3aca4f5b6c19e8079bea4a090f2fb302a842066"
+    },
+    "pisa:2022:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2022-database.html"
+    },
+    "pisa:2022:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2022-datasets/questionnaires/COMPUTER-BASED%20STUDENT%20questionnaire%20PISA%202022.pdf",
+      "sha256": "80531c9601a672357236c29904c6497608e7e92592db2246820328a371437df5"
+    },
+    "pisa:2022:b": {
+      "role": "b",
+      "url": "https://webfs.oecd.org/pisa2022/CY08MSP_CODEBOOK_27thJune24.xlsx",
+      "sha256": "e130e8ea3bb328d09a02789291673531300870967e236dd8f658e7052e12c974"
+    },
+    "pisa:2025:database": {
+      "role": "database",
+      "url": "https://www.oecd.org/en/data/datasets/pisa-2025-database.html"
+    },
+    "pisa:2025:q": {
+      "role": "q",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2025-datasets/questionnaires/STUDENT%20QUESTIONNAIRE%20PISA%202025.pdf",
+      "sha256": "9fac758f10e089400e56351fc2c9493403187f929e9f76714098d83d965eb81f"
+    },
+    "pisa:2025:b": {
+      "role": "b",
+      "url": "https://webfs.oecd.org/pisa2022/2025/PISA2025_Codebook.xlsx",
+      "sha256": "d527a3e75f4c2b49c9810728bea78381683ac98ddb28d40cc7d3824086473b1c"
+    }
+  }
+}

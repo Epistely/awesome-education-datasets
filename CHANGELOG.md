@@ -2,6 +2,8 @@
 
 ## Unreleased · 待发布
 
+- Split the directory into 30 bilingual study guides. Added a relational index and nine PISA student guides with document checksums and coding notes.<br>
+  目录拆分为 30 个双语详情页，新增关联索引和九轮 PISA 学生问卷指南，附文档校验值与编码说明。
 - Added the OECD PISA 2025 database and codebook alongside the 2022 school belonging example. Both cycles belong to one study series.<br>
   补充 OECD PISA 2025 数据库与代码本入口，保留 2022 年学校归属感示例。两轮调查仍计为一个项目。
 

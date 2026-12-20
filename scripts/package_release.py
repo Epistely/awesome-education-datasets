@@ -9,6 +9,9 @@ FILES = (
     'data/catalog.csv','data/catalog.json','data/labels.json','data/references.csv','data/schema.json',
     'docs/china.md','docs/standards.md','docs/maintenance.md','docs/source-log.csv',
     'docs/evidence.md','docs/link-audit.csv','docs/publication-audit.csv',
+    'data/pisa.json','data/relations.json','docs/model.md',
+    *(f"datasets/{r['series']}.md" for r in read('catalog')),
+    *(f"datasets/pisa/{c['year']}.md" for c in read('pisa')['cycles']),
 )
 def digest(data):
     return hashlib.sha256(data).hexdigest()
