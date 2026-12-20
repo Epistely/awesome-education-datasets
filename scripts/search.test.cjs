@@ -54,3 +54,10 @@ for(const lang of ['zh','en']){
  get('#toggle').onclick();
 }
 console.log('PASS: China survey searches and bilingual policy warnings');
+
+change('q','PISA 2025');
+assert.equal(count(),1);
+assert(get('#list').innerHTML.includes('pisa-2025-database.html'));
+assert(get('#list').innerHTML.includes('pisa-2022-database.html'));
+assert(get('#list').innerHTML.includes('BELONG'));
+console.log('PASS: PISA 2025 search and distinct 2022 measurement example');

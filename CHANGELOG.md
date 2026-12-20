@@ -1,5 +1,10 @@
 # Changelog · 版本记录
 
+## Unreleased · 待发布
+
+- Added the OECD PISA 2025 database and codebook alongside the 2022 school belonging example. Both cycles belong to one study series.<br>
+  补充 OECD PISA 2025 数据库与代码本入口，保留 2022 年学校归属感示例。两轮调查仍计为一个项目。
+
 ## 1.0.0 · 2026-12-20
 
 **First release · 首个正式版**

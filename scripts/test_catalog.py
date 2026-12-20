@@ -69,6 +69,14 @@ class Tests(unittest.TestCase):
         self.assertIn('EASS2015WorkLifeModuleCodebook.pdf',r['evidence'])
         for v in r['caution'].values():
             for k in ('A7b','01','02','14'):self.assertIn(k,v)
+    def test_pisa_cycles(self):
+        r=next(x for x in self.r if x['series']=='pisa')
+        self.assertEqual((r['edition'],r['variable']),('2022','BELONG'))
+        self.assertTrue(r['entry'].endswith('pisa-2022-database.html'))
+        self.assertTrue(r['supplement'].endswith('pisa-2025-database.html'))
+        for lang in ('en','zh'):
+            self.assertIn(r['supplement'],render(self.r,lang))
+            self.assertIn('PISA 2025',r['caution'][lang])
     def test_cfps_2022(self):
         r=next(x for x in self.r if x['series']=='cfps')
         self.assertEqual((r['variable'],r['fee']),('CFPS2022EDUY','unconfirmed'))

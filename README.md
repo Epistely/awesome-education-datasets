@@ -20,7 +20,7 @@ Select a study below to see its documentation. To search by topic, variable or D
 
 |Research question|Where to start|What to check|
 |---|---|---|
-|How do students experience school belonging?|[PISA 2022](#ds-pisa)|Check the BELONG index and the survey weights.|
+|How do students experience school belonging?|[PISA 2022](#ds-pisa)|Check BELONG and the survey weights. [PISA 2025 files](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)|
 |How do Chinese surveys measure education?|[CFPS](#ds-cfps) · [CGSS](#ds-cgss) · [CLHLS](#ds-clhls)|Compare [completed years, level attended and grouped years](docs/china.md).|
 |When do learners use course materials?|[OULAD](#ds-oulad)|Daily clicks measure interactions. They cannot establish time on task.|
 
@@ -121,12 +121,12 @@ Unit of observation · Student
 **Measurement**　`BELONG` · Derived index · Data documentation<br>
 Volume II, ST034 student item block
 
-Distinguish the six questions from the derived index. Check scale changes across cycles.
+The six items and the derived BELONG index refer to PISA 2022 here. The PISA 2025 database provides public files in SAS and SPSS formats. Check its codebook, item wording and scale comparability before comparing cycles. The 2025 technical report is still a draft.
 
 **Access**　Direct download · Free<br>
 OECD §3 requires attribution, including downstream attribution. Check dataset and third-party exceptions.
 
-[Provider](https://www.oecd.org/en/data/datasets/pisa-2022-database.html) · [Measure](https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html) · [Context / Supplement](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html) · [Terms](https://www.oecd.org/en/about/terms-conditions.html) · [Fees](https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html)
+[Provider](https://www.oecd.org/en/data/datasets/pisa-2022-database.html) · [Measure](https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html) · [Context](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html) · [Terms](https://www.oecd.org/en/about/terms-conditions.html) · [Fees](https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html) · [PISA 2025 database and codebook](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)
 
 **Dataset reference**<br>
 OECD. Programme for International Student Assessment (2022). https://www.oecd.org/en/data/datasets/pisa-2022-database.html

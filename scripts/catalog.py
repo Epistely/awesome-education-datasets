@@ -46,6 +46,7 @@ def validate(rows):
 LINKS=['entry','evidence','context','policy','fee_source','supplement']
 LABELS=read('labels')
 def render(rows,l):
+    pisa_latest=next(x['supplement'] for x in rows if x['series']=='pisa')
     def t(a,b):return a if l=='en' else b
     def label(k):return LABELS[k][l]
     def g(k):return label(r[k])
@@ -60,7 +61,7 @@ def render(rows,l):
          t('Select a study below to see its documentation. To search by topic, variable or DOI, download the HTML file and open it in a browser.','点击下表的项目简称可查看详细说明。下载 HTML 文件并用浏览器打开，即可按主题、变量或 DOI 检索。'),
          '## '+t('Start with a question','从研究问题出发'),
          t('|Research question|Where to start|What to check|','|研究问题|推荐入口|分析前核对|')+'\n|---|---|---|\n'+
-         t('|How do students experience school belonging?|[PISA 2022](#ds-pisa)|Check the BELONG index and the survey weights.|\n|How do Chinese surveys measure education?|[CFPS](#ds-cfps) · [CGSS](#ds-cgss) · [CLHLS](#ds-clhls)|Compare [completed years, level attended and grouped years](docs/china.md).|\n|When do learners use course materials?|[OULAD](#ds-oulad)|Daily clicks measure interactions. They cannot establish time on task.|','|学生如何感知学校归属感？|[PISA 2022](#ds-pisa)|核对 BELONG 指数的构造与抽样权重。|\n|中国调查如何测量教育经历？|[CFPS](#ds-cfps) · [CGSS](#ds-cgss) · [CLHLS](#ds-clhls)|比较[已完成年限、最高就读层次与年限分组](docs/china.md)。|\n|学习者何时使用课程资源？|[OULAD](#ds-oulad)|每日点击次数反映互动频次，无法直接推算学习时长。|'),
+         t('|How do students experience school belonging?|[PISA 2022](#ds-pisa)|Check BELONG and the survey weights. [PISA 2025 files]('+pisa_latest+')|\n|How do Chinese surveys measure education?|[CFPS](#ds-cfps) · [CGSS](#ds-cgss) · [CLHLS](#ds-clhls)|Compare [completed years, level attended and grouped years](docs/china.md).|\n|When do learners use course materials?|[OULAD](#ds-oulad)|Daily clicks measure interactions. They cannot establish time on task.|','|学生如何感知学校归属感？|[PISA 2022](#ds-pisa)|核对 BELONG 指数与抽样权重。[PISA 2025 数据]('+pisa_latest+')|\n|中国调查如何测量教育经历？|[CFPS](#ds-cfps) · [CGSS](#ds-cgss) · [CLHLS](#ds-clhls)|比较[已完成年限、最高就读层次与年限分组](docs/china.md)。|\n|学习者何时使用课程资源？|[OULAD](#ds-oulad)|每日点击次数反映互动频次，无法直接推算学习时长。|'),
          t('**Before analysis** · Match the release, population and unit of observation to your question. Check field names, missing codes and weights. The example paper may cover a different sample. [Editorial guide](docs/standards.md) · [Evidence log](docs/source-log.csv)','**分析前**　核对版本、研究对象、记录单位、字段名、缺失码和权重。示例论文可能使用不同样本。参见[编辑规范](docs/standards.md)和[来源台账](docs/source-log.csv)。'),
          t('**Access and reuse** · Unstated fees do not imply free access. Check the current agreements for [CFPS](#ds-cfps) and [CLHLS](#ds-clhls). Permission to analyse data does not establish redistribution rights.','**获取与使用**　未说明费用不等于免费。[CFPS](#ds-cfps) 和 [CLHLS](#ds-clhls) 的现行协议仍需核实。获准分析数据不代表可以再次分发。')]
     cards=[]
@@ -70,6 +71,8 @@ def render(rows,l):
         for r in subset:
             out[-1]+=f"\n|[{r['name']}](#ds-{r['series']})|{r['edition']}|{f('topic')}|{g('access')}|{g('fee')}|"
             names=t(['Provider','Measure','Context','Terms','Fees','Supplement'],['数据入口','测量依据','背景资料','使用条款','费用依据','补充材料'])
+            if r['series']=='pisa':
+                names[-1]=t('PISA 2025 database and codebook','PISA 2025 数据库与代码本')
             grouped={}
             for k,a in zip(LINKS,names):grouped.setdefault(r[k],[]).append(a)
             sources=' · '.join('['+' / '.join(a)+']('+u+')' for u,a in grouped.items())

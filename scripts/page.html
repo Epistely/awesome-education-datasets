@@ -30,6 +30,7 @@ $('#count').textContent=use.length+' / '+rows.length+t(' 个项目与统计系�
 $('#list').innerHTML=use.map(r=>{
 let g=k=>esc(labels[r[k]][lang]),f=k=>esc(r[k][lang]),v=k=>esc(r[k]),line=(a,b)=>'<dt>'+a+'</dt><dd>'+b+'</dd>';
 let grouped=new Map(), names=t(['数据入口','测量依据','背景','条款核查','费用核查','补充资料'],['Provider','Measure','Context','Terms check','Fee check','Supplement']);
+if(r.series==='pisa')names[5]=t('PISA 2025 数据库与代码本','PISA 2025 database and codebook');
 ['entry','evidence','context','policy','fee_source','supplement'].forEach((k,i)=>grouped.set(r[k],[...(grouped.get(r[k])||[]),names[i]]));
 return '<details id="'+r.series+'" '+(opened.has(r.series)?'open':'')+'><summary><span><strong>'+v('name')+'</strong><small>'+g('category')+'</small></span><span>'+f('title')+'<small>'+v('edition')+' · '+f('region')+'</small></span><span>'+f('topic')+'<small>'+g('measure_type')+'</small></span><span>'+g('access')+'<small>'+g('fee')+'</small></span></summary><section><h2>'+f('question')+'</h2><dl>'+
 line(t('对象与设计','Population'),f('population')+' · '+g('design'))+line(t('记录单位','Record unit'),f('unit'))+

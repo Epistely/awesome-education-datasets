@@ -34,7 +34,7 @@
     "context": "https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html",
     "policy": "https://www.oecd.org/en/about/terms-conditions.html",
     "fee_source": "https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html",
-    "supplement": "https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html",
+    "supplement": "https://www.oecd.org/en/data/datasets/pisa-2025-database.html",
     "question": {
       "en": "How connected do students feel to their school?",
       "zh": "学生感到自己属于所在学校吗？"
@@ -50,8 +50,8 @@
       "zh": "第二卷 ST034 学生题组"
     },
     "caution": {
-      "en": "Distinguish the six questions from the derived index. Check scale changes across cycles.",
-      "zh": "区分六个题项和派生指数。跨轮次比较前核对量表调整。"
+      "en": "The six items and the derived BELONG index refer to PISA 2022 here. The PISA 2025 database provides public files in SAS and SPSS formats. Check its codebook, item wording and scale comparability before comparing cycles. The 2025 technical report is still a draft.",
+      "zh": "本例的六个题项和 BELONG 派生指数对应 PISA 2022。PISA 2025 已提供 SAS 和 SPSS 格式的公开数据。跨轮次分析前应核对 2025 代码本、题目措辞和量表可比性。2025 技术报告目前为初稿。"
     },
     "review": "documented",
     "checked": "2026-12-20",

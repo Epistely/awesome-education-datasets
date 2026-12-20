@@ -20,7 +20,7 @@
 
 |研究问题|推荐入口|分析前核对|
 |---|---|---|
-|学生如何感知学校归属感？|[PISA 2022](#ds-pisa)|核对 BELONG 指数的构造与抽样权重。|
+|学生如何感知学校归属感？|[PISA 2022](#ds-pisa)|核对 BELONG 指数与抽样权重。[PISA 2025 数据](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)|
 |中国调查如何测量教育经历？|[CFPS](#ds-cfps) · [CGSS](#ds-cgss) · [CLHLS](#ds-clhls)|比较[已完成年限、最高就读层次与年限分组](docs/china.md)。|
 |学习者何时使用课程资源？|[OULAD](#ds-oulad)|每日点击次数反映互动频次，无法直接推算学习时长。|
 
@@ -121,12 +121,12 @@
 **测量**　`BELONG` · 派生指数 · 数据说明<br>
 第二卷 ST034 学生题组
 
-区分六个题项和派生指数。跨轮次比较前核对量表调整。
+本例的六个题项和 BELONG 派生指数对应 PISA 2022。PISA 2025 已提供 SAS 和 SPSS 格式的公开数据。跨轮次分析前应核对 2025 代码本、题目措辞和量表可比性。2025 技术报告目前为初稿。
 
 **数据获取**　直接下载 · 明确免费<br>
 OECD 第 3 节要求署名并传递署名要求。另查数据集例外与第三方权利。
 
-[数据入口](https://www.oecd.org/en/data/datasets/pisa-2022-database.html) · [测量依据](https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html) · [背景资料 / 补充材料](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html) · [使用条款](https://www.oecd.org/en/about/terms-conditions.html) · [费用依据](https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html)
+[数据入口](https://www.oecd.org/en/data/datasets/pisa-2022-database.html) · [测量依据](https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html) · [背景资料](https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html) · [使用条款](https://www.oecd.org/en/about/terms-conditions.html) · [费用依据](https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html) · [PISA 2025 数据库与代码本](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)
 
 **数据引用线索**<br>
 OECD. Programme for International Student Assessment (2022). https://www.oecd.org/en/data/datasets/pisa-2022-database.html

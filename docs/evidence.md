@@ -26,3 +26,9 @@ The [publication table](publication-audit.csv) compares identifiers and normalis
 The [link snapshot](link-audit.csv) records transport results for the listed URLs. A response does not prove access to a file. The check stops at identity services, non-HTTPS redirects and verification pages. CSSD links are reserved for manual review. Two DOI resolvers remain in the monitoring list while article titles link directly to their publishers.
 
 [外链快照](link-audit.csv)记录所列地址的网络检查结果。收到响应不代表获得文件权限。遇到身份服务、非加密跳转或验证页时停止跟随。CSSD 站点保留人工核查。两篇论文已链接出版方页面，仍保留 DOI 解析监测。
+
+## PISA 2025
+
+The [OECD database](https://www.oecd.org/en/data/datasets/pisa-2025-database.html) lists public SAS and SPSS files, questionnaires and a codebook. The technical report is a draft. The catalogue's school belonging example and selected paper use PISA 2022. The link snapshot records the 2025 page as page-extract because its content was reviewed separately from the automated run.
+
+[OECD 数据库](https://www.oecd.org/en/data/datasets/pisa-2025-database.html)列出 SAS 和 SPSS 公开数据、问卷与代码本，技术报告尚为初稿。目录中的学校归属感示例与代表论文仍对应 2022 年。2025 页面正文单独核查，在外链快照中记为 page-extract。

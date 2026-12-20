@@ -4,7 +4,7 @@ PISA,evidence,https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a
 PISA,context,https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html,page,site:oecd.org PISA 2022 15-year-olds PISA sampling population 2022
 PISA,policy,https://www.oecd.org/en/about/terms-conditions.html,page,site:oecd.org terms conditions OECD data datasets PISA free use redistribution licence
 PISA,fee_source,https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html,page,site:oecd.org free of charge OECD data download free open access data explorer
-PISA,supplement,https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html,page,site:oecd.org PISA 2022 15-year-olds PISA sampling population 2022
+PISA,supplement,https://www.oecd.org/en/data/datasets/pisa-2025-database.html,page,"OECD PISA 2025 Database, Public Use Files, Codebook and compendia, draft technical report. Separate cycle from the 2022 example."
 TIMSS,entry,https://www.iea.nl/data-tools/repository/timss,page,site:iea.nl TIMSS 2023 data repository DOI grade 4 TIMSS 2023 data
 TIMSS,evidence,https://www.iea.nl/sites/default/files/2025-02/T23_UG-International-Database.pdf,page,"site:iea.nl ""TIMSS 2023"" grade 4 international database mathematics results TIMSS"
 TIMSS,context,https://www.iea.nl/node/4611,page,"site:iea.nl ""TIMSS 2023"" grade 4 international database mathematics results TIMSS"
