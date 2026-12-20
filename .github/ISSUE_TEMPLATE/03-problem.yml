@@ -1,0 +1,31 @@
+name: Report a problem / 功能反馈
+description: Report a search, display, export or accessibility problem. 报告检索、显示、导出或无障碍问题。
+title: '[Problem] '
+body:
+- type: markdown
+  attributes:
+    value: English or 中文. Public references only. Never attach personal data, restricted files or credentials. 只提供公开资料，勿附个人数据、受限文件或凭据。
+- type: input
+  id: environment
+  attributes:
+    label: Page, language, browser or system / 页面、语言、浏览器或系统
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce / 复现步骤
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: Expected and observed results / 预期与实际结果
+  validations:
+    required: true
+- type: input
+  id: affiliation
+  attributes:
+    label: Relationship with the provider, if any / 与提供方的关系（如有）
+  validations:
+    required: false

@@ -1,0 +1,59 @@
+name: Catalogue
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * 1'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          fetch-depth: ${{ github.event_name == 'push' && '0' || '1' }}
+      - name: Review reachable history
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: python3 scripts/history.py
+      - name: Install validation dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/catalog-env"
+          "$RUNNER_TEMP/catalog-env/bin/python" -m pip install PyYAML==6.0.3 jsonschema==4.26.0
+          echo "$RUNNER_TEMP/catalog-env/bin" >> "$GITHUB_PATH"
+      - name: Run catalogue regression suite
+        run: bash tests/regression.sh
+      - if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        run: python3 scripts/monitor.py
+      - name: Build reader archive
+        run: |
+          python3 scripts/package_release.py
+          (cd dist && sha256sum -c SHA256SUMS)
+      - name: Retain reader archive and checksums
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: education-datasets-review
+          path: |
+            dist/*.zip
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 14
+  destinations:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Check external destinations
+        run: python3 scripts/online.py
+      - name: Verify bibliographic records
+        run: python3 scripts/publications.py

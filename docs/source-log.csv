@@ -1,0 +1,181 @@
+﻿Series,Field,URL,Evidence route,Discovery query or locator
+PISA,entry,https://www.oecd.org/en/data/datasets/pisa-2022-database.html,page,site:oecd.org PISA 2022 database download codebooks
+PISA,evidence,https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-15.html,page,"site:oecd.org ""BELONG"" ""ST034"" 2022 PISA belonging"
+PISA,context,https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html,page,site:oecd.org PISA 2022 15-year-olds PISA sampling population 2022
+PISA,policy,https://www.oecd.org/en/about/terms-conditions.html,page,site:oecd.org terms conditions OECD data datasets PISA free use redistribution licence
+PISA,fee_source,https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html,page,site:oecd.org free of charge OECD data download free open access data explorer
+PISA,supplement,https://www.oecd.org/en/publications/pisa-2022-results-volume-iv_5a849c2a-en/full-report/component-7.html,page,site:oecd.org PISA 2022 15-year-olds PISA sampling population 2022
+TIMSS,entry,https://www.iea.nl/data-tools/repository/timss,page,site:iea.nl TIMSS 2023 data repository DOI grade 4 TIMSS 2023 data
+TIMSS,evidence,https://www.iea.nl/sites/default/files/2025-02/T23_UG-International-Database.pdf,page,"site:iea.nl ""TIMSS 2023"" grade 4 international database mathematics results TIMSS"
+TIMSS,context,https://www.iea.nl/node/4611,page,"site:iea.nl ""TIMSS 2023"" grade 4 international database mathematics results TIMSS"
+TIMSS,policy,https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf,page,site:iea.nl data repository IEA license terms use free non commercial data redistribution
+TIMSS,fee_source,https://ilsa-gateway.org/studies/data/1698,page,site:ilsa-gateway.org TIMSS 2023 access free of charge international database
+TIMSS,supplement,https://www.iea.nl/node/4611,page,"site:iea.nl ""TIMSS 2023"" grade 4 international database mathematics results TIMSS"
+PIRLS,entry,https://www.iea.nl/data-tools/repository/pirls,page,site:iea.nl PIRLS 2021 user guide overall reading plausible values ASRREA01 2021
+PIRLS,evidence,https://www.iea.nl/sites/default/files/2025-01/Manual-for-the-IDB-Analyzer-%28Version%205%200%29.pdf,page,site:iea.nl PIRLS 2021 ASRREA01 plausible values overall reading User guide ASRREA
+PIRLS,context,https://www.ilsa-gateway.org/studies/measures/1697,page,site:ilsa-gateway.org PIRLS 2021 PV reading plausible values ASRREA
+PIRLS,policy,https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf,page,site:iea.nl data repository IEA license terms use free non commercial data redistribution
+PIRLS,fee_source,https://www.ilsa-gateway.org/studies/data/1697,page,site:ilsa-gateway.org PIRLS 2021 Data freely available
+PIRLS,supplement,https://www.iea.nl/data-tools/repository-direct/1970?cycle=1036,page,site:iea.nl data repository PIRLS 2021 DOI international database
+ICCS,entry,https://www.iea.nl/data-tools/repository/iccs,page,site:iea.nl ICCS 2022 international database civic knowledge download
+ICCS,evidence,https://www.iea.nl/sites/default/files/2024-02/ICCS2022_UG_Chapters_Final.pdf,page,site:iea.nl ICCS 2022 PV1CIV variables plausible values civic knowledge
+ICCS,context,https://www.ilsa-gateway.org/studies/designs/1759,page,site:ilsa-gateway.org ICCS 2022 grade 8 target population ICILS grade eight
+ICCS,policy,https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf,page,site:iea.nl data repository IEA license terms use free non commercial data redistribution
+ICCS,fee_source,https://www.iea.nl/data-tools/repository/iccs,page,site:iea.nl ICCS 2022 international database civic knowledge download
+ICCS,supplement,https://ilsa-gateway.org/studies/data/1759,page,site:ilsa-gateway.org ICCS 2022 data freely available data files
+ICILS,entry,https://www.iea.nl/data-tools/repository/icils,page,site:iea.nl ICILS 2023 international database computer literacy download
+ICILS,evidence,https://www.iea.nl/sites/default/files/2025-02/ICILS_2023_User_Guide.pdf,page,site:iea.nl PV1CIL ICILS 2023 CIL plausible values
+ICILS,context,https://www.ilsa-gateway.org/studies/designs/1661,page,site:ilsa-gateway.org ICILS 2023 grade eight population eighth grade
+ICILS,policy,https://www.iea.nl/sites/default/files/data-repository/Disclaimer_and_License_Agreement.pdf,page,site:iea.nl data repository IEA license terms use free non commercial data redistribution
+ICILS,fee_source,https://www.iea.nl/data-tools/repository/icils,page,site:iea.nl ICILS 2023 international database computer literacy download
+ICILS,supplement,https://ilsa-gateway.org/studies/data/1661,page,site:ilsa-gateway.org ICILS 2023 data freely available data files
+PIAAC,entry,https://www.oecd.org/en/data/datasets/piaac-2nd-cycle-database.html,page,site:oecd.org PIAAC 2023 public use data files literacy cycle 2
+PIAAC,evidence,https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/03/survey-of-adult-skills-2023-data-analysis-manual_07d531f6/25a87a9d-en.pdf,page,"site:oecd.org ""PVLIT1"" 2023 PIAAC literacy PVLIT10 cycle 2"
+PIAAC,context,https://www.oecd.org/en/about/programmes/piaac/piaac-frequently-asked-questions-faqs.html,page,site:oecd.org PIAAC cycle 2 PVLIT1 literacy age 16 65
+PIAAC,policy,https://www.oecd.org/en/about/terms-conditions.html,page,site:oecd.org terms conditions OECD data datasets PISA free use redistribution licence
+PIAAC,fee_source,https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html,page,site:oecd.org free of charge OECD data download free open access data explorer
+PIAAC,supplement,https://www.oecd.org/en/about/programmes/piaac/piaac-frequently-asked-questions-faqs.html,page,site:oecd.org PIAAC cycle 2 PVLIT1 literacy age 16 65
+TALIS,entry,https://www.oecd.org/en/data/datasets/talis-2018-database.html,page,site:oecd.org TALIS 2018 database lower secondary teacher job satisfaction questionnaire download
+TALIS,evidence,https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/talis/talis2018supportmaterials/TALIS_2018_Technical_Report.pdf,page,site:oecd.org TALIS 2018 job satisfaction T3JOBSA scale teachers
+TALIS,context,https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/talis/talis2018supportmaterials/TALIS_2018-TALIS_Starting_Strong_2018_User_Guide.pdf,page,site:oecd.org TALIS 2018 job satisfaction T3JOBSA scale teachers
+TALIS,policy,https://www.oecd.org/en/about/terms-conditions.html,page,site:oecd.org terms conditions OECD data datasets PISA free use redistribution licence
+TALIS,fee_source,https://www.oecd.org/en/about/news/press-releases/2024/07/oecd-data-publications-and-analysis-become-freely-accessible.html,page,site:oecd.org free of charge OECD data download free open access data explorer
+TALIS,supplement,https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/talis/talis2018supportmaterials/TALIS_2018-TALIS_Starting_Strong_2018_User_Guide.pdf,page,site:oecd.org TALIS 2018 job satisfaction T3JOBSA scale teachers
+SSES,entry,https://www.oecd.org/en/data/datasets/SSES-Round-2-Database.html,page,site:oecd.org SSES 2023 database public use files persistence OECD survey
+SSES,evidence,https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/survey-on-social-and-emotional-skills/site-note-r2-2d-report/Site%20note%20China2%202024.pdf,page,site:oecd.org SSES 2023 persistence task performance 10 15 skills
+SSES,context,https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/05/oecd-survey-on-social-and-emotional-skills-2023-technical-report_06401f20/c37f1703-en.pdf,page,site:oecd.org SSES 2023 database public use files persistence OECD survey
+SSES,policy,https://www.oecd.org/en/data/datasets/SSES-Round-2-Database.html,page,site:oecd.org SSES 2023 database public use files persistence OECD survey
+SSES,fee_source,https://www.oecd.org/en/data/datasets/SSES-Round-2-Database.html,page,site:oecd.org SSES 2023 database public use files persistence OECD survey
+SSES,supplement,https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/05/oecd-survey-on-social-and-emotional-skills-2023-technical-report_06401f20/c37f1703-en.pdf,page,site:oecd.org SSES 2023 database public use files persistence OECD survey
+HBSC,entry,https://data-browser.hbsc.org/measure/schoolwork-pressure/,page,site:hbsc.org data browser 2021 2022 school pressure age free access licence
+HBSC,evidence,https://data-browser.hbsc.org/measure/schoolwork-pressure/,page,site:hbsc.org data browser 2021 2022 school pressure age free access licence
+HBSC,context,https://www.hbsc.org/data/,page,site:hbsc.org data browser access free 2021/22 download terms data licence
+HBSC,policy,https://www.hbsc.org/data/,page,site:hbsc.org data browser access free 2021/22 download terms data licence
+HBSC,fee_source,https://data-browser.hbsc.org/measure/schoolwork-pressure/,page,site:hbsc.org data browser 2021 2022 school pressure age free access licence
+HBSC,supplement,https://www.hbsc.org/data/,page,site:hbsc.org data browser access free 2021/22 download terms data licence
+GSHS,entry,https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description,page,site:who.int Indonesia GSHS 2015 public use data non commercial access terms students
+GSHS,evidence,https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/variable/F3/V165?name=Q21,page,site:who.int GSHS data students 13 17 school bullying Indonesia 2015 public use microdata codebook
+GSHS,context,https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description,page,site:who.int Indonesia GSHS 2015 public use data non commercial access terms students
+GSHS,policy,https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description,page,site:who.int Indonesia GSHS 2015 public use data non commercial access terms students
+GSHS,fee_source,https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description,page,site:who.int Indonesia GSHS 2015 public use data non commercial access terms students
+GSHS,supplement,https://extranet.who.int/ncdsmicrodata/index.php/catalog/489/study-description,page,site:who.int Indonesia GSHS 2015 public use data non commercial access terms students
+CGSS,entry,https://cssd.ruc.edu.cn/dataset/70?versionNo=2.0,browser,2015 · CSSD v2.0 · A7a · entry
+CGSS,evidence,https://jgss.daishodai.ac.jp/research/codebook/EASS2015WorkLifeModuleCodebook.pdf#page=267,page,"EASS 2015 Work Life Module Codebook, CGSS 2015 questionnaire, A7a and A7b, Chinese and English"
+CGSS,context,https://cgss.ruc.edu.cn/info/1014/1015.htm,page,site:cgss.ruc.edu.cn CGSS 2021 数据 开放 下载 教育程度 A7a 免费
+CGSS,policy,https://cssd.ruc.edu.cn/api/v1/hub/licenses/3/preview,browser,2015 · CSSD v2.0 · A7a · policy
+CGSS,fee_source,https://cssd.ruc.edu.cn/terms_use,browser,2015 · CSSD v2.0 · A7a · fee_source
+CGSS,supplement,https://cssd.ruc.edu.cn/guide,browser,2015 · CSSD v2.0 · A7a · supplement
+CFPS,entry,https://www.isss.pku.edu.cn/cfps/en/data/public/index.htm,page,"CFPS Public Data, Data Center and PKU Open Data routes"
+CFPS,evidence,https://www.isss.pku.edu.cn/cfps/docs/20241102182535367192.pdf,page,"CFPS 2022 guide §3.2.4, construction and hot-deck imputation"
+CFPS,context,https://www.isss.pku.edu.cn/cfps/docs/20191120153635719411.pdf,page,2022 · CFPS2022EDUY · context
+CFPS,policy,https://www.isss.pku.edu.cn/cfps/sjzx/yhsyxy/7e0dd1025b004c0c8fb0188e19ae0e4f.htm,index,"CFPS 用户使用协议 2026-08-31, clauses 1–7, indexed text only"
+CFPS,fee_source,https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1867171/full,page,"Frontiers in Nutrition 2026, Data availability statement, includes 2022. Author report only."
+CFPS,supplement,https://www.isss.pku.edu.cn/cfps/cjwt/fbxg/1379028.htm,page,"CFPS 2024-08-22 publication FAQ, sharing and geographic restrictions"
+CEPS,entry,https://cssd.ruc.edu.cn/dataset/144?versionNo=1.0,browser,2013/14 · CSSD v1.0 · G9 · C22 · entry
+CEPS,evidence,https://ceps.ruc.edu.cn/__local/E/3E/53/A79731C8960FF6CBE305DFCD9E4_AFFB258D_774B3.pdf?e=.pdf,page,2013/14 · CSSD v1.0 · G9 · C22 · evidence
+CEPS,context,https://ceps.ruc.edu.cn/__local/B/D8/E0/9AF3AF02994CCA5B32D90019E6F_C13CF117_18387C.pdf?e=.pdf,page,2013/14 · CSSD v1.0 · G9 · C22 · context
+CEPS,policy,https://cssd.ruc.edu.cn/api/v1/hub/licenses/3/preview,browser,2013/14 · CSSD v1.0 · G9 · C22 · policy
+CEPS,fee_source,https://cssd.ruc.edu.cn/terms_use,browser,2013/14 · CSSD v1.0 · G9 · C22 · fee_source
+CEPS,supplement,https://cssd.ruc.edu.cn/guide,browser,2013/14 · CSSD v1.0 · G9 · C22 · supplement
+CHARLS,entry,https://charls.pku.edu.cn/sj/a2011nqgjxdc.htm,page,site:charls.pku.edu.cn 2011 基线 全国调查 数据下载 45 岁
+CHARLS,evidence,https://charls.pku.edu.cn/wenjian/jixianjiahuwenjuan.pdf,page,site:charls.pku.edu.cn 2018 您的最高学历 教育程度 ba004
+CHARLS,context,https://charls.pku.edu.cn/,page,site:charls.pku.edu.cn 2011 基线 全国调查 数据下载 45 岁
+CHARLS,policy,https://charls.pku.edu.cn/Faq/cjwt.htm,page,site:charls.pku.edu.cn 数据 使用协议 申请 注册 免费 不得
+CHARLS,fee_source,https://charls.pku.edu.cn/Faq/cjwt.htm,page,site:charls.pku.edu.cn 数据 使用协议 申请 注册 免费 不得
+CHARLS,supplement,https://charls.pku.edu.cn/,page,site:charls.pku.edu.cn 2011 基线 全国调查 数据下载 45 岁
+CLHLS,entry,https://opendata.pku.edu.cn/file.xhtml?fileId=10357,page,"PKU file 10357, dataset citation V2 and parent link. Parent terms unverified"
+CLHLS,evidence,https://link.springer.com/article/10.1186/s12877-018-0785-4,page,"BMC Geriatrics 2018, Methods, Education, analytical groups"
+CLHLS,context,https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi%3A10.18170%2FDVN%2FZ6TVA0,page,"Z6TVA0, distinct 2008 cross-section. Files and Terms of Access, companion only"
+CLHLS,policy,https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi%3A10.18170%2FDVN%2FWBO7LK&version=2.0,index,"WBO7LK V2, group application, restricted files and waiver. Current file agreement unverified"
+CLHLS,fee_source,https://pmc.ncbi.nlm.nih.gov/articles/PMC3893304/,page,Earlier project description of free scholarly use after agreement. Current fees unverified
+CLHLS,supplement,https://opendata.pku.edu.cn/file.xhtml?fileId=292&version=1.1,page,"Z6TVA0 file 292 version 1.1. File record only, PDF contents unverified"
+MCS,entry,https://cls.ucl.ac.uk/cls-studies/millennium-cohort-study/mcs-age-14-sweep/,page,site:cls.ucl.ac.uk millennium cohort study age 14 education mental health data access UK data service
+MCS,evidence,https://cls.ucl.ac.uk/wp-content/uploads/2017/12/MCS6-Young-Person-Questionnaire.pdf,page,site:cls.ucl.ac.uk MCS age 14 strength difficulties questionnaire age 14 sweep mental health 2015 questionnaire score
+MCS,context,https://doc.ukdataservice.ac.uk/doc/8156/mrdoc/pdf/mcs6_user_guide_ed2_2020-08-10.pdf,page,site:ukdataservice.ac.uk 8156 millennium cohort study sixth sweep safeguarded end user licence age 14
+MCS,policy,https://ukdataservice.ac.uk/find-data/access-conditions/safeguarded-access/,page,site:ukdataservice.ac.uk free non commercial end user licence download safeguarded data
+MCS,fee_source,https://ukdataservice.ac.uk/help/access-policy/frequently-asked-questions-faqs-about-how-to-get-data-and-our-access-policy/,page,site:ukdataservice.ac.uk non-commercial data free access charges registration research data free of charge
+MCS,supplement,https://doc.ukdataservice.ac.uk/doc/8156/mrdoc/pdf/mcs6_user_guide_ed2_2020-08-10.pdf,page,site:ukdataservice.ac.uk 8156 millennium cohort study sixth sweep safeguarded end user licence age 14
+NLSY97,entry,https://www.nlsinfo.org/content/getting-started/accessing-data,page,site:nlsinfo.org NLSY97 free public use access NLS investigator round 20 data
+NLSY97,evidence,https://www.nlsinfo.org/content/cohorts/nlsy97/other-documentation/codebook-supplement/appendix-1-education-variable,page,site:nlsinfo.org NLSY97 highest grade completed CVC_HGC public data download
+NLSY97,context,https://www.bls.gov/nls/notices/2024/nlsy97-data-release-20.htm,page,site:bls.gov NLSY97 public use terms data access 1997 birth 1980 1984 latest round 20
+NLSY97,policy,https://www.nlsinfo.org/content/getting-started/accessing-data,page,site:nlsinfo.org NLSY97 free public use access NLS investigator round 20 data
+NLSY97,fee_source,https://www.nlsinfo.org/content/getting-started/accessing-data,page,site:nlsinfo.org NLSY97 free public use access NLS investigator round 20 data
+NLSY97,supplement,https://www.bls.gov/nls/cohorts.htm,page,site:bls.gov NLSY97 public use terms data access 1997 birth 1980 1984 latest round 20
+IPEDS,entry,https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023,page,Fall 2023 · Final · EFALEVEL · entry
+IPEDS,evidence,https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023,page,Fall 2023 · Final · EFALEVEL · evidence
+IPEDS,context,https://nces.ed.gov/ipeds,page,Fall 2023 · Final · EFALEVEL · context
+IPEDS,policy,https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023,page,Fall 2023 · Final · EFALEVEL · policy
+IPEDS,fee_source,https://catalog.data.gov/dataset/ipeds-fall-enrollment-race-ethnicity-gender-attendance-status-and-level-of-student-fa-2023,page,Fall 2023 · Final · EFALEVEL · fee_source
+IPEDS,supplement,https://nces.ed.gov/ipeds,page,Fall 2023 · Final · EFALEVEL · supplement
+CCD,entry,https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151,page,2022/23 · v1a · Student membership · entry
+CCD,evidence,https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151,page,2022/23 · v1a · Student membership · evidence
+CCD,context,https://nces.ed.gov/ccd/quickfacts.asp,page,site:nces.ed.gov CCD 2022-23 membership school level files students nonfiscal 2022-23 download data
+CCD,policy,https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151,page,2022/23 · v1a · Student membership · policy
+CCD,fee_source,https://ies.ed.gov/use-work/dataset/2022-23-common-core-data-ccd-universe-files-version-1a?pubid=2024151,page,2022/23 · v1a · Student membership · fee_source
+CCD,supplement,https://nces.ed.gov/ccd/files.asp,page,site:nces.ed.gov CCD 2022-23 membership school level files students nonfiscal 2022-23 download data
+DfE-SPC,entry,https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore,page,site:explore-education-statistics.service.gov.uk schools pupils characteristics 2023/24 free school meals data download open government licence
+DfE-SPC,evidence,https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore,page,site:explore-education-statistics.service.gov.uk schools pupils characteristics 2023/24 free school meals data download open government licence
+DfE-SPC,context,https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24,page,site:gov.uk schools pupils characteristics 2023/24 free school meals data England open government licence
+DfE-SPC,policy,https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore,page,site:explore-education-statistics.service.gov.uk schools pupils characteristics 2023/24 free school meals data download open government licence
+DfE-SPC,fee_source,https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2023-24/explore,page,site:explore-education-statistics.service.gov.uk schools pupils characteristics 2023/24 free school meals data download open government licence
+DfE-SPC,supplement,https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/,page,2023/24 · FSM eligibility by region · supplement
+STARS,entry,https://microdata.worldbank.org/catalog/5943,page,site:microdata.worldbank.org Ghana Strengthening Teacher Accountability data endline randomized test score access STAR education
+STARS,evidence,https://microdata.worldbank.org/catalog/5943/variable/F6/V1850?name=maths_h_score,page,site:microdata.worldbank.org Ghana 5943 variable math assessment pupil 2019 STARS score math
+STARS,context,https://microdata.worldbank.org/catalog/5943,page,site:microdata.worldbank.org Ghana Strengthening Teacher Accountability data endline randomized test score access STAR education
+STARS,policy,https://microdata.worldbank.org/catalog/5943,page,site:microdata.worldbank.org Ghana Strengthening Teacher Accountability data endline randomized test score access STAR education
+STARS,fee_source,https://microdata.worldbank.org/catalog/5943,page,site:microdata.worldbank.org Ghana Strengthening Teacher Accountability data endline randomized test score access STAR education
+STARS,supplement,https://microdata.worldbank.org/catalog/5943,page,site:microdata.worldbank.org Ghana Strengthening Teacher Accountability data endline randomized test score access STAR education
+EGRS-II,entry,https://microdata.worldbank.org/catalog/3863,page,site:microdata.worldbank.org impact evaluation education randomized school reading Niger Kenya India public use dataset randomized controlled trial
+EGRS-II,evidence,https://microdata.worldbank.org/catalog/3863,page,site:microdata.worldbank.org impact evaluation education randomized school reading Niger Kenya India public use dataset randomized controlled trial
+EGRS-II,context,https://microdata.worldbank.org/catalog/3863/related-materials,page,site:microdata.worldbank.org 3863 learner assessment English word recognition reading variable w4 correct words read 2019
+EGRS-II,policy,https://microdata.worldbank.org/catalog/3863,page,site:microdata.worldbank.org impact evaluation education randomized school reading Niger Kenya India public use dataset randomized controlled trial
+EGRS-II,fee_source,https://microdata.worldbank.org/catalog/3863,page,site:microdata.worldbank.org impact evaluation education randomized school reading Niger Kenya India public use dataset randomized controlled trial
+EGRS-II,supplement,https://microdata.worldbank.org/catalog/3863/related-materials,page,site:microdata.worldbank.org 3863 learner assessment English word recognition reading variable w4 correct words read 2019
+SIHR,entry,https://microdata.worldbank.org/index.php/catalog/3778,page,site:microdata.worldbank.org impact evaluation education randomized schools cash Malawi school enrollment public data access policy
+SIHR,evidence,https://microdata.worldbank.org/catalog/3778/variable/F18/V634?name=s7q07a,page,"site:microdata.worldbank.org ""Schooling, Income"" grade highest attended school 2012 secondary round Malawi school PI enrollment SIHR4 grade"
+SIHR,context,https://microdata.worldbank.org/catalog/3778/data-dictionary/F18,page,"site:microdata.worldbank.org ""SIHR4_PII_S7A_public.dta"" partner Malawi 2012 partner education household roster"
+SIHR,policy,https://microdata.worldbank.org/index.php/catalog/3778,page,site:microdata.worldbank.org impact evaluation education randomized schools cash Malawi school enrollment public data access policy
+SIHR,fee_source,https://microdata.worldbank.org/index.php/catalog/3778,page,site:microdata.worldbank.org impact evaluation education randomized schools cash Malawi school enrollment public data access policy
+SIHR,supplement,https://microdata.worldbank.org/catalog/3778/data-dictionary/F18,page,"site:microdata.worldbank.org ""SIHR4_PII_S7A_public.dta"" partner Malawi 2012 partner education household roster"
+OULAD,entry,https://archive.ics.uci.edu/dataset/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset,page,site:archive.ics.uci.edu open university learning analytics dataset oulad sum_click
+OULAD,evidence,https://pmc.ncbi.nlm.nih.gov/articles/PMC5704676/,page,"""sum_click"" OULAD site:nature.com OR site:pmc.ncbi.nlm.nih.gov Open university learning analytics dataset"
+OULAD,context,https://archive.ics.uci.edu/dataset/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset,page,site:archive.ics.uci.edu open university learning analytics dataset oulad sum_click
+OULAD,policy,https://archive.ics.uci.edu/dataset/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset,page,site:archive.ics.uci.edu open university learning analytics dataset oulad sum_click
+OULAD,fee_source,https://pmc.ncbi.nlm.nih.gov/articles/PMC5704676/,page,"""sum_click"" OULAD site:nature.com OR site:pmc.ncbi.nlm.nih.gov Open university learning analytics dataset"
+OULAD,supplement,https://archive.ics.uci.edu/dataset/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset,page,site:archive.ics.uci.edu open university learning analytics dataset oulad sum_click
+EdNet,entry,https://github.com/riiid/ednet,page,"site:github.com/riiid/ednet ""license"" noncommercial EdNet CC BY"
+EdNet,evidence,https://github.com/riiid/ednet,page,"site:github.com/riiid/ednet ""license"" noncommercial EdNet CC BY"
+EdNet,context,https://github.com/riiid/ednet,page,"site:github.com/riiid/ednet ""license"" noncommercial EdNet CC BY"
+EdNet,policy,https://github.com/riiid/ednet,page,"site:github.com/riiid/ednet ""license"" noncommercial EdNet CC BY"
+EdNet,fee_source,https://github.com/riiid/ednet,page,"site:github.com/riiid/ednet ""license"" noncommercial EdNet CC BY"
+EdNet,supplement,https://github.com/riiid/ednet,page,"site:github.com/riiid/ednet ""license"" noncommercial EdNet CC BY"
+ASSISTments,entry,https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010,page,site:sites.google.com assistments 2009 2010 skill builder correct data download
+ASSISTments,evidence,https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data,page,site:sites.google.com assistments 2009 2010 skill builder correct data download
+ASSISTments,context,https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010,page,site:sites.google.com assistments 2009 2010 skill builder correct data download
+ASSISTments,policy,https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010,page,site:sites.google.com assistments 2009 2010 skill builder correct data download
+ASSISTments,fee_source,https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010,page,site:sites.google.com assistments 2009 2010 skill builder correct data download
+ASSISTments,supplement,https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010,page,site:sites.google.com assistments 2009 2010 skill builder correct data download
+EPM,entry,https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset,page,site:archive.ics.uci.edu educational process mining EPM 2012 student activity logs variables license
+EPM,evidence,https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset,page,site:archive.ics.uci.edu educational process mining EPM 2012 student activity logs variables license
+EPM,context,https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset,page,site:archive.ics.uci.edu educational process mining EPM 2012 student activity logs variables license
+EPM,policy,https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset,page,site:archive.ics.uci.edu educational process mining EPM 2012 student activity logs variables license
+EPM,fee_source,https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset,page,site:archive.ics.uci.edu educational process mining EPM 2012 student activity logs variables license
+EPM,supplement,https://archive.ics.uci.edu/dataset/346/educational%2Bprocess%2Bmining%2Bepm%2Ba%2Blearning%2Banalytics%2Bdata%2Bset,page,site:archive.ics.uci.edu educational process mining EPM 2012 student activity logs variables license
+WDI,entry,https://data.worldbank.org/indicator/SE.SEC.ENRR,page,site:data.worldbank.org School enrollment secondary gross SE.SEC.ENRR CC BY 4.0
+WDI,evidence,https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SE.SEC.ENRR,page,site:worldbank.org WDI school enrollment SE.SEC.ENRR license source metadata gross secondary indicator
+WDI,context,https://data.worldbank.org/indicator/SE.SEC.ENRR,page,site:data.worldbank.org School enrollment secondary gross SE.SEC.ENRR CC BY 4.0
+WDI,policy,https://data.worldbank.org/indicator/SE.SEC.ENRR,page,site:data.worldbank.org School enrollment secondary gross SE.SEC.ENRR CC BY 4.0
+WDI,fee_source,https://data.worldbank.org/,page,SE.SEC.ENRR · 1970–2025 · SE.SEC.ENRR · fee_source
+WDI,supplement,https://data.worldbank.org/indicator/SE.SEC.ENRR,page,site:data.worldbank.org School enrollment secondary gross SE.SEC.ENRR CC BY 4.0
+UIS,entry,https://databrowser.uis.unesco.org/resources/bulk,page,SDG 4.1.2 · 2026-11 bulk · SDG 4.1.2 · entry
+UIS,evidence,https://www.uis.unesco.org/sites/default/files/medias/fichiers/2025/07/Metadata-4.1.2.pdf,page,site:uis.unesco.org SDG 4.1.2 completion rate education data download terms licence CC BY
+UIS,context,https://databrowser.uis.unesco.org/about,page,SDG 4.1.2 · 2026-11 bulk · SDG 4.1.2 · context
+UIS,policy,https://databrowser.uis.unesco.org/terms-and-conditions,page,site:uis.unesco.org data licence Creative Commons terms use datasets data browser
+UIS,fee_source,https://databrowser.uis.unesco.org/terms-and-conditions,page,site:uis.unesco.org data licence Creative Commons terms use datasets data browser
+UIS,supplement,https://databrowser.uis.unesco.org/,page,SDG 4.1.2 · 2026-11 bulk · SDG 4.1.2 · supplement
+HDRO,entry,https://hdr.undp.org/data-center/documentation-and-downloads,page,site:hdr.undp.org mean years schooling data center 2025 download composite indices 1990 2023
+HDRO,evidence,https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf,page,site:hdr.undp.org 'mean years of schooling' 25 technical notes 2025
+HDRO,context,https://hdr.undp.org/sites/default/files/publications/additional-files/2023-06/ahdr-2022-full-report.pdf,page,site:hdr.undp.org 25 and older mean years of schooling definition UNDP years 2023
+HDRO,policy,https://hdr.undp.org/terms-use,page,site:hdr.undp.org 2025 human development report data mean years of schooling 2023 download data licence
+HDRO,fee_source,https://hdr.undp.org/data-center/documentation-and-downloads,page,site:hdr.undp.org mean years schooling data center 2025 download composite indices 1990 2023
+HDRO,supplement,https://hdr.undp.org/sites/default/files/publications/additional-files/2023-06/ahdr-2022-full-report.pdf,page,site:hdr.undp.org 25 and older mean years of schooling definition UNDP years 2023

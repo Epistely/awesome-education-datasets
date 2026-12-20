@@ -1,0 +1,49 @@
+name: Suggest a dataset / 推荐数据库
+description: Suggest a study and a specific release. 推荐一个研究项目及具体版本。
+title: '[Dataset] '
+body:
+- type: markdown
+  attributes:
+    value: English or 中文. Public references only. Never attach personal data, restricted files or credentials. 只提供公开资料，勿附个人数据、受限文件或凭据。
+- type: input
+  id: study
+  attributes:
+    label: Study, provider and release / 项目、机构与版本
+  validations:
+    required: true
+- type: input
+  id: source
+  attributes:
+    label: Official public URL / 官方公开网址
+  validations:
+    required: true
+- type: textarea
+  id: scope
+  attributes:
+    label: Population, design and educational question / 研究对象、设计与教育问题
+  validations:
+    required: true
+- type: textarea
+  id: measure
+  attributes:
+    label: Measure and documentation locator / 测量项与文档位置
+  validations:
+    required: true
+- type: textarea
+  id: access
+  attributes:
+    label: Access, fees and usage terms / 获取、费用及条款
+  validations:
+    required: false
+- type: input
+  id: paper
+  attributes:
+    label: Example publication and DOI / 论文及 DOI
+  validations:
+    required: false
+- type: input
+  id: affiliation
+  attributes:
+    label: Relationship with the provider, if any / 与提供方的关系（如有）
+  validations:
+    required: false

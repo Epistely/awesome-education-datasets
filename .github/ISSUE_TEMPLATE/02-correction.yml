@@ -1,0 +1,31 @@
+name: Correct a record / 修订条目
+description: Report an outdated link, error, new release or changed terms. 反馈失效链接、错误、新版本或条款变动。
+title: '[Correction] '
+body:
+- type: markdown
+  attributes:
+    value: English or 中文. Public references only. Never attach personal data, restricted files or credentials. 只提供公开资料，勿附个人数据、受限文件或凭据。
+- type: input
+  id: record
+  attributes:
+    label: Study and edition / 项目及版本
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Affected text or outdated URL / 涉及内容或旧网址
+  validations:
+    required: true
+- type: textarea
+  id: change
+  attributes:
+    label: Suggested correction and supporting evidence / 建议与依据
+  validations:
+    required: false
+- type: input
+  id: affiliation
+  attributes:
+    label: Relationship with the provider, if any / 与提供方的关系（如有）
+  validations:
+    required: false

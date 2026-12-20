@@ -1,0 +1,166 @@
+{
+  "assessment": {
+    "en": "Assessments",
+    "zh": "标准化测评"
+  },
+  "survey": {
+    "en": "Surveys",
+    "zh": "专题调查"
+  },
+  "panel": {
+    "en": "Longitudinal studies",
+    "zh": "纵向追踪"
+  },
+  "admin": {
+    "en": "Administrative data",
+    "zh": "行政与机构记录"
+  },
+  "trial": {
+    "en": "Intervention trials",
+    "zh": "干预试验"
+  },
+  "log": {
+    "en": "Learning analytics",
+    "zh": "学习日志"
+  },
+  "indicator": {
+    "en": "Indicators",
+    "zh": "统计指标"
+  },
+  "direct": {
+    "en": "Direct download",
+    "zh": "直接下载"
+  },
+  "browser": {
+    "en": "Public tables",
+    "zh": "公开汇总表"
+  },
+  "portal": {
+    "en": "Provider portal",
+    "zh": "平台获取"
+  },
+  "registration": {
+    "en": "Registration",
+    "zh": "注册或认证"
+  },
+  "application": {
+    "en": "Application",
+    "zh": "申请审核"
+  },
+  "free": {
+    "en": "Free",
+    "zh": "明确免费"
+  },
+  "conditional": {
+    "en": "Free for non-commercial use",
+    "zh": "非商业用途免费"
+  },
+  "historical": {
+    "en": "Historically free",
+    "zh": "历史免费说明"
+  },
+  "unstated": {
+    "en": "Fee not stated",
+    "zh": "未见收费说明"
+  },
+  "unconfirmed": {
+    "en": "Fee unconfirmed",
+    "zh": "费用待核"
+  },
+  "repeated-cross-section": {
+    "en": "Repeated cross-section",
+    "zh": "重复横断面"
+  },
+  "cross-section": {
+    "en": "Cross-section",
+    "zh": "横断面"
+  },
+  "longitudinal": {
+    "en": "Longitudinal",
+    "zh": "纵向追踪"
+  },
+  "experiment": {
+    "en": "Randomised trial",
+    "zh": "随机试验"
+  },
+  "event-log": {
+    "en": "Activity log",
+    "zh": "行为日志"
+  },
+  "time-series": {
+    "en": "Time series",
+    "zh": "时间序列"
+  },
+  "family": {
+    "en": "Variable family",
+    "zh": "变量组"
+  },
+  "field": {
+    "en": "Field",
+    "zh": "数据字段"
+  },
+  "index": {
+    "en": "Derived index",
+    "zh": "派生指数"
+  },
+  "item": {
+    "en": "Questionnaire item",
+    "zh": "问卷题号"
+  },
+  "construct": {
+    "en": "Construct",
+    "zh": "测量构念"
+  },
+  "measure": {
+    "en": "Published indicator",
+    "zh": "公布指标"
+  },
+  "file": {
+    "en": "File ID",
+    "zh": "文件标识"
+  },
+  "wave": {
+    "en": "Includes selected cycle",
+    "zh": "含所选轮次或子集"
+  },
+  "other": {
+    "en": "Different sample or release",
+    "zh": "其他样本或版本"
+  },
+  "design": {
+    "en": "Design or methods",
+    "zh": "设计或方法"
+  },
+  "related": {
+    "en": "Related data product",
+    "zh": "关联数据产品"
+  },
+  "series": {
+    "en": "Same series",
+    "zh": "同一统计系列"
+  },
+  "manual": {
+    "en": "Technical guide",
+    "zh": "技术指南"
+  },
+  "itemform": {
+    "en": "Questionnaire",
+    "zh": "原始问卷"
+  },
+  "dictionary": {
+    "en": "Variable dictionary",
+    "zh": "变量字典"
+  },
+  "descriptor": {
+    "en": "Data documentation",
+    "zh": "数据说明"
+  },
+  "secondary": {
+    "en": "Secondary account",
+    "zh": "二手文献"
+  },
+  "metadata": {
+    "en": "Indicator or table definition",
+    "zh": "指标或表定义"
+  }
+}
