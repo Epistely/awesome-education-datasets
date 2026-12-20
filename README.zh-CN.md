@@ -4,7 +4,7 @@
 
 # 全球教育研究数据库精选
 
-[English](README.md) · 简体中文 · [参与维护](CONTRIBUTING.md) · [版本记录](CHANGELOG.md) · [v1.0.0-rc.3](VERSION)
+[English](README.md) · 简体中文 · [参与维护](CONTRIBUTING.md) · [版本记录](CHANGELOG.md) · [v1.0.0](VERSION)
 
 收录教育学、心理学与社会科学领域的 **30 个研究项目和统计系列**。每个条目从一个研究问题出发，列明数据版本、测量依据、获取条件和一篇代表文献。
 

@@ -1,4 +1,4 @@
-# Awesome Education Datasets v1.0.0-rc.3 · Release candidate / 候选版
+# Awesome Education Datasets v1.0.0
 
 Explore 30 studies and statistical series across seven categories, from international assessments and longitudinal surveys to classroom trials and learning analytics. Each record connects a research question to a release, measure, access route and published example.
 

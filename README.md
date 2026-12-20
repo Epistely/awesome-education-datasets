@@ -4,7 +4,7 @@
 
 # Awesome Education Datasets
 
-English · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [v1.0.0-rc.3](VERSION)
+English · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [v1.0.0](VERSION)
 
 Explore **30 studies and statistical series** across education, psychology and the social sciences. Each entry pairs a research question with a specific release, a measure, access conditions and a published example.
 

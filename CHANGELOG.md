@@ -1,8 +1,8 @@
 # Changelog · 版本记录
 
-## 1.0.0-rc.3 · 2026-12-20
+## 1.0.0 · 2026-12-20
 
-**Release candidate · 候选版**
+**First release · 首个正式版**
 
 - Browse 30 studies and statistical series across seven categories in English and Chinese. Search the offline catalogue by question, measure or DOI.<br>
   双语目录收录七类共 30 个项目和统计系列，离线版支持按研究问题、测量指标或 DOI 检索。
